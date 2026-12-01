@@ -59,6 +59,23 @@ function refreshCampaign() {
 refreshCampaign();
 setInterval(refreshCampaign, 60000);
 
+// Balão do cupom: aparece durante a campanha até o visitante fechar (vale pela sessão).
+const couponBalloon = $('#coupon-balloon');
+if (couponBalloon) {
+  let dismissed = false;
+  try { dismissed = sessionStorage.getItem('aurea-coupon-closed') === '1'; } catch {}
+  if (!dismissed && campaignActive()) setTimeout(() => { couponBalloon.hidden = false; }, 1200);
+  $('[data-close-coupon]', couponBalloon).addEventListener('click', () => {
+    couponBalloon.hidden = true;
+    try { sessionStorage.setItem('aurea-coupon-closed', '1'); } catch {}
+  });
+  $('[data-copy-coupon]', couponBalloon).addEventListener('click', async event => {
+    const code = event.currentTarget.dataset.copyCoupon;
+    try { await navigator.clipboard.writeText(code); toast(`Cupom ${code} copiado. Cole no checkout da sua turma.`); }
+    catch { toast(`Seu cupom: ${code}. Use no checkout da sua turma.`); }
+  });
+}
+
 // Filtros das turmas, sem depender de serviços externos.
 $$('[data-filter]').forEach(button => {
   button.addEventListener('click', () => {

@@ -33,6 +33,8 @@ export async function build() {
     'BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Aurea Pre-Vestibular//Calendario 2027//PT-BR', 'CALSCALE:GREGORIAN', 'X-WR-CALNAME:Áurea - Início das aulas 2027',
     ...[
       ['enem-med', '20270201', '20270202', 'Áurea - Início das aulas Enem Med'],
+      ['matematica', '20270217', '20270218', 'Áurea - Início do curso de Matemática'],
+      ['redacao', '20270218', '20270219', 'Áurea - Início do curso de Redação'],
       ['unimontes-pro', '20270301', '20270302', 'Áurea - Início das aulas Unimontes Pró'],
     ].flatMap(([id, start, end, summary]) => ['BEGIN:VEVENT', `UID:${id}-2027@aurea-pre-vestibular`, 'DTSTAMP:20261124T120000Z', `DTSTART;VALUE=DATE:${start}`, `DTEND;VALUE=DATE:${end}`, `SUMMARY:${summary}`, 'DESCRIPTION:Consulte horários e detalhes com a equipe do Áurea.', 'END:VEVENT']),
     'END:VCALENDAR', '',

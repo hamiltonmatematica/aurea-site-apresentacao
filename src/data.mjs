@@ -10,8 +10,11 @@ export const site = {
   // Iara: assistente 24 horas para dúvidas sobre o Áurea.
   iaraWhatsapp: '553884366953', iaraPhone: '(38) 8436-6953',
   studentPortal: '',
+  // Checkout de matrícula. Cada turma + pacote vira /aurea/<turma>-<pacote>-2027.
+  // A campanha é o cupom site.campaign.coupon, cadastrado no checkout com o mesmo % e a mesma data.
+  checkout: 'https://checkoutaurea.vercel.app/aurea',
   domain: '',
-  campaign: { enabled: true, discount: 33, deadline: '2026-12-31T23:59:59-03:00', deadlineLabel: '31 de dezembro de 2026' },
+  campaign: { enabled: true, discount: 33, coupon: 'AUREA33', deadline: '2026-12-31T23:59:59-03:00', deadlineLabel: '31 de dezembro de 2026' },
 };
 
 export const courses = [
@@ -74,12 +77,12 @@ export const courses = [
   },
   {
     id: 'redacao', name: 'Redação', short: 'REDAÇÃO', theme: 'light', category: ['especificos'],
-    eyebrow: 'CURSO ESPECÍFICO DE REDAÇÃO', title: ['REDAÇÃO.'],
+    eyebrow: 'CURSO EXTENSIVO DE REDAÇÃO', title: ['REDAÇÃO.'],
     intro: 'Escreva, receba a correção e reescreva com quem conhece o caminho.',
-    description: 'Curso de Redação com o professor Alysson Luiz: aulas ao vivo às quintas, das 17h às 19h, presencial e online, com correção semanal com professor e com IA.',
-    cardDescription: 'Redação com o professor Alysson Luiz. Quintas, das 17h às 19h, presencial e online.',
+    description: 'Curso extensivo de Redação com o professor Alysson Luiz, com início em 18 de fevereiro de 2027: aulas às quintas, das 17h às 19h, na turma presencial ou na turma online, com correção semanal com professor e com IA.',
+    cardDescription: 'Redação com o professor Alysson Luiz. Turma extensiva às quintas, das 17h às 19h, a partir de 18/02. Presencial ou online.',
     audience: 'Para quem quer evoluir na escrita para o Enem, a Unimontes e outros vestibulares e concursos.',
-    start: 'Quintas, das 17h às 19h. Presencial e online.', startShort: 'QUINTAS • 17H ÀS 19H',
+    start: '18 de fevereiro de 2027. Turma extensiva às quintas, das 17h às 19h, presencial ou online.', startShort: 'INÍCIO 18 FEV • QUINTAS', startISO: '2027-02-18',
     workload: 'Aula ao vivo semanal e produção de textos de acordo com a sua rotina.',
     mentorship: 'Orientação a partir do Relatório de Estudos e Perfil Preparatório.',
     complete: '4', compact: 'Não previsto', correction: '1 com professor + 2 com IA, por semana', revision: 'Conforme o planejamento do curso',
@@ -92,12 +95,12 @@ export const courses = [
   },
   {
     id: 'matematica', name: 'Matemática', short: 'MATEMÁTICA', theme: 'orange', category: ['especificos'],
-    eyebrow: 'CURSO ESPECÍFICO DE MATEMÁTICA', title: ['MATEMÁTICA.'],
+    eyebrow: 'CURSO EXTENSIVO DE MATEMÁTICA', title: ['MATEMÁTICA.'],
     intro: 'Base sólida, muita questão e segurança para a prova.',
-    description: 'Curso de Matemática com o professor Hamilton Vinícius: aulas ao vivo às quartas, das 14h às 17h, presencial e online, com banco de 200 mil questões.',
-    cardDescription: 'Matemática com o professor Hamilton Vinícius. Quartas, das 14h às 17h, presencial e online.',
+    description: 'Curso extensivo de Matemática com o professor Hamilton Vinícius, com início em 17 de fevereiro de 2027: aulas às quartas, das 14h às 17h, na turma presencial ou na turma online, com banco de 200 mil questões.',
+    cardDescription: 'Matemática com o professor Hamilton Vinícius. Turma extensiva às quartas, das 14h às 17h, a partir de 17/02. Presencial ou online.',
     audience: 'Para quem quer construir ou fortalecer a base em Matemática para vestibulares e concursos.',
-    start: 'Quartas, das 14h às 17h. Presencial e online.', startShort: 'QUARTAS • 14H ÀS 17H',
+    start: '17 de fevereiro de 2027. Turma extensiva às quartas, das 14h às 17h, presencial ou online.', startShort: 'INÍCIO 17 FEV • QUARTAS', startISO: '2027-02-17',
     workload: 'Aula ao vivo semanal e prática em questões de acordo com a sua rotina.',
     mentorship: 'Orientação a partir do Relatório de Estudos e Perfil Preparatório.',
     complete: '4', compact: 'Não previsto', correction: 'Não se aplica', revision: 'Conforme o planejamento do curso',
@@ -132,8 +135,8 @@ export const enrollMessage = 'Olá! Gostaria de marcar um atendimento para matr�
 // Mentorias individuais, diferencial do Infinity.
 export const mentors = [
   { name: 'Bárbara', initials: 'BA', photo: '/assets/images/mentora-barbara.webp', area: 'Medicina', role: 'Mentora de Medicina', line: 'Quer passar em Medicina? Conversa comigo.', bio: 'Aprovada em 10 cursos de Medicina pelo Brasil. Acadêmica de Medicina pela Unimontes.', theme: 'orange' },
-  { name: 'Hamilton Vinícius', initials: 'HV', photo: '/assets/images/mentor-hamilton.webp', area: 'Enem e estratégia', role: 'Mentor de Enem e estratégia', line: 'Seu tempo é o recurso mais valioso. Eu te ajudo a investir onde dá resultado.', bio: 'Prof. Ms., diretor de Tecnologias Educacionais e professor do Curso de Matemática.', theme: 'blue' },
-  { name: 'Alysson Luiz', initials: 'AL', photo: '/assets/images/mentor-alysson.webp', area: 'Redação', role: 'Mentor de Redação', line: 'Redação se aprende escrevendo. E reescrevendo com quem conhece o caminho.', bio: 'Prof. Dr., diretor pedagógico e professor do Curso de Redação.', theme: 'dark' },
+  { name: 'Hamilton Vinícius', initials: 'HV', whatsapp: '5538991538392', photo: '/assets/images/mentor-hamilton.webp', area: 'Enem e estratégia', role: 'Mentor de Enem e estratégia', line: 'Seu tempo é o recurso mais valioso. Eu te ajudo a investir onde dá resultado.', bio: 'Prof. Ms., diretor de Tecnologias Educacionais e professor do Curso de Matemática.', theme: 'blue' },
+  { name: 'Alysson Luiz', initials: 'AL', whatsapp: '5538999573075', photo: '/assets/images/mentor-alysson.webp', area: 'Redação', role: 'Mentor de Redação', line: 'Redação se aprende escrevendo. E reescrevendo com quem conhece o caminho.', bio: 'Prof. Dr., diretor pedagógico e professor do Curso de Redação.', theme: 'dark' },
 ];
 
 // Preencher com fotos (em assets/images/aprovados/) e depoimentos autorizados.
@@ -151,18 +154,18 @@ export const journey = [
 ];
 
 export const faq = [
-  ['Preciso esperar as aulas começarem para estudar?', 'Não precisa esperar. Depois da matrícula, a preparação já começa com diagnóstico e planejamento. As aulas do Enem Med começam em 1º de fevereiro de 2027 e as do Unimontes Pró em 1º de março de 2027. O calendário dos demais cursos pode ser consultado com a equipe.'],
+  ['Preciso esperar as aulas começarem para estudar?', 'Não precisa esperar. Depois da matrícula, a preparação já começa com diagnóstico e planejamento. As aulas do Enem Med começam em 1º de fevereiro de 2027, as do Unimontes Pró em 1º de março, o curso de Matemática em 17 de fevereiro e o de Redação em 18 de fevereiro de 2027.'],
   ['O Áurea é online ou presencial?', 'A preparação combina recursos digitais e opções presenciais. Você encontra videoaulas, aulas ao vivo e acompanhamento online. O pacote Experiência Híbrida inclui também ambiente de estudos, lives e cursos presenciais de Matemática e Redação. Consulte com a equipe a disponibilidade, os horários e a unidade das atividades do seu pacote.'],
   ['Qual turma é indicada para mim?', 'Enem Med tem foco no Enem. Unimontes Pró é voltada ao vestibular da Unimontes. O Mix combina as duas preparações. Os cursos de Redação e de Matemática são separados e atendem quem busca aprofundamento em cada disciplina. O Raio-X Áurea oferece uma orientação inicial para ajudar nessa escolha.'],
-  ['Posso fazer só Redação ou só Matemática?', 'Sim. Os cursos com Alysson Luiz e Hamilton Vinícius podem ser feitos separadamente ou em um pacote com as duas disciplinas. Matemática acontece às quartas, das 14h às 17h, e Redação às quintas, das 17h às 19h, presencial e online.'],
+  ['Posso fazer só Redação ou só Matemática?', 'Sim. Os cursos com Alysson Luiz e Hamilton Vinícius podem ser feitos separadamente ou em um pacote com as duas disciplinas. São turmas extensivas: Matemática começa em 17 de fevereiro, às quartas, das 14h às 17h, e Redação em 18 de fevereiro, às quintas, das 17h às 19h. Cada curso tem uma turma presencial e uma turma online; a presencial tem valor maior.'],
   ['Como funciona o acompanhamento?', 'As turmas completas preveem relatórios semanais, lives quinzenais de orientação e mentorias mensais. O Mix inclui ainda atendimento individualizado quinzenal pelo LigaMed. A disponibilidade de cada serviço depende da turma e do pacote contratados.'],
   ['O teste de perfil é o simulado diagnóstico?', 'São etapas diferentes. O Raio-X Áurea é uma orientação inicial baseada nas suas respostas sobre objetivo e rotina. Ele sugere uma turma e primeiros passos. O simulado diagnóstico faz parte da preparação após a matrícula e permite uma análise acadêmica mais completa com a equipe.'],
   ['Onde vejo os valores e faço minha matrícula?', 'A tabela de investimentos 2027 está na página de pacotes, com valores à vista e em 6 parcelas para cada turma. Para matricular, marque um atendimento pelo WhatsApp com a equipe comercial.'],
 ];
 
 export const team = [
-  { name: 'Prof. Dr. Alysson Luiz', initials: 'AL', photo: '/assets/images/mentor-alysson.webp', role: 'Direção pedagógica, de ensino e preparação', discipline: 'Professor de Redação', theme: 'blue' },
-  { name: 'Prof. Ms. Hamilton Vinícius', initials: 'HV', photo: '/assets/images/mentor-hamilton.webp', role: 'Direção de Tecnologias Educacionais e Soluções', discipline: 'Professor de Matemática', theme: 'orange' },
+  { name: 'Prof. Dr. Alysson Luiz', initials: 'AL', whatsapp: '5538999573075', firstName: 'Alysson', photo: '/assets/images/mentor-alysson.webp', role: 'Direção pedagógica, de ensino e preparação', discipline: 'Professor de Redação', theme: 'blue' },
+  { name: 'Prof. Ms. Hamilton Vinícius', initials: 'HV', whatsapp: '5538991538392', firstName: 'Hamilton', photo: '/assets/images/mentor-hamilton.webp', role: 'Direção de Tecnologias Educacionais e Soluções', discipline: 'Professor de Matemática', theme: 'orange' },
   { name: 'Emanuele Takaki', initials: 'ET', role: 'Coordenação Comercial' },
   { name: 'Maria Eduarda Braga', initials: 'MB', role: 'Coordenação Pedagógica' },
   { name: 'Ingrid', initials: 'IN', role: 'Coordenação de Materiais e Produtos' },
@@ -181,6 +184,15 @@ export const questions = [
 
 export function campaignActive(now = new Date()) {
   return site.campaign.enabled && now.getTime() <= new Date(site.campaign.deadline).getTime();
+}
+
+export function checkoutUrl(courseId, planId) {
+  return site.checkout ? `${site.checkout}/${courseId}-${planId}-2027` : '';
+}
+
+// WhatsApp individual de um professor/mentor, com mensagem pronta.
+export function personUrl(phone, firstName) {
+  return `https://wa.me/${phone}?text=${encodeURIComponent(`Olá, ${firstName}! Vim pelo site do Áurea e quero conversar sobre a minha preparação.`)}`;
 }
 
 export function iaraUrl(message = 'Olá, Iara! Tenho uma dúvida sobre o Áurea.') {

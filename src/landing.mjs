@@ -1,5 +1,5 @@
 // Blocos da página de matrículas 2027 (copy "Áurea Pré-Vestibular 2027").
-import { site, courses, plans, pricing, installments, mentors, testimonials, weeklyLive, team, enrollMessage, campaignActive, contactUrl, iaraUrl } from './data.mjs';
+import { site, courses, plans, pricing, installments, mentors, testimonials, weeklyLive, team, enrollMessage, campaignActive, contactUrl, iaraUrl, checkoutUrl, personUrl } from './data.mjs';
 import { e, icon } from './components.mjs';
 import { approvedPosts } from './approved-list.mjs';
 
@@ -145,10 +145,10 @@ export function priceTable(course, { heading = true } = {}) {
     const [cash, part] = pricing[course.id][p.id];
     const featured = p.id === 'infinity';
     return `<article class="price-row${featured ? ' is-featured' : ''}"${featured ? ` data-shader="infinity"` : ''}>${featured ? '<canvas class="shader-canvas" aria-hidden="true"></canvas>' : ''}
-      <div class="price-name">${featured ? '<span class="price-badge">Recomendado</span>' : ''}<h4>Pacote ${e(p.name)}</h4><p>${e(isSpecific ? (featured ? 'Curso digital completo, com todas as soluções do curso.' : 'Curso digital com aulas e atividades presenciais.') : p.key)}</p>${!isSpecific && p.id !== 'hybrid' ? `<span class="price-count">${p.count} ${e(p.label)}</span>` : ''}</div>
+      <div class="price-name">${featured ? '<span class="price-badge">Recomendado</span>' : ''}<h4>${isSpecific ? (p.id === 'hybrid' ? 'Turma presencial' : 'Turma online') : `Pacote ${e(p.name)}`}</h4><p>${e(isSpecific ? (p.id === 'hybrid' ? 'Aulas presenciais no Áurea, com todas as soluções do curso digital.' : 'Aulas ao vivo online, com videoaulas e todas as soluções do curso.') : p.key)}</p>${isSpecific && course.startISO ? `<span class="price-count">Turma extensiva • início ${course.startISO.slice(8, 10)}/${course.startISO.slice(5, 7)}</span>` : ''}${!isSpecific && p.id !== 'hybrid' ? `<span class="price-count">${p.count} ${e(p.label)}</span>` : ''}</div>
       <div class="price-cash"><small>À vista</small><strong>R$ ${cash}</strong></div>
       <div class="price-part"><small>ou parcelado</small><strong>${installments}x R$ ${part}</strong></div>
-      ${enrollButton('Quero este', featured ? 'btn-white' : 'btn-outline', course, p)}</article>`;
+      <div class="price-actions">${checkoutUrl(course.id, p.id) ? `<a class="btn ${featured ? 'btn-white' : 'btn-primary'}" href="${e(checkoutUrl(course.id, p.id))}">Matricular agora</a>` : ''}<a class="price-wa" href="${e(enrollUrl(course, p))}" ${external}>${icon('whatsapp')}<span>Tirar dúvidas no WhatsApp</span></a></div></article>`;
   }).join('')}</div>`;
 }
 
@@ -156,7 +156,7 @@ export function packagesSection({ courseId = '' } = {}) {
   const list = courseId ? courses.filter(c => c.id === courseId) : courses;
   return `<section class="lp-section lp-packages" id="pacotes"><div class="container">${sectionHead('TABELA DE INVESTIMENTOS 2027', '4 PACOTES<br><span class="text-blue">PARA CADA TURMA.</span>', 'Você decide quanto pode investir e quais são as principais soluções para a sua preparação.')}
     <div class="plan-explain">${plans.map(p => `<article class="${p.id === 'infinity' ? 'is-featured' : ''}"><span class="plan-explain-tag">${e(p.tag)}</span><h3>${e(p.name)}</h3><p>${e(p.description)}</p>${p.id !== 'hybrid' ? `<strong>${p.count} <small>${e(p.label)}</small></strong>` : `<strong>Digital <small>+ presencial</small></strong>`}</article>`).join('')}</div>
-    ${list.length > 1 ? `<div class="price-switch" data-tab-group="prices"><div class="portal-tabs price-tabs" role="tablist" aria-label="Escolha a turma para ver os valores">${list.map((c, i) => `<button id="price-tab-${c.id}" role="tab" data-tab="preco-${c.id}" aria-controls="preco-${c.id}" aria-selected="${i === 0}" tabindex="${i === 0 ? '0' : '-1'}">${e(c.name)}</button>`).join('')}</div>${list.map((c, i) => `<div id="preco-${c.id}" role="tabpanel" aria-labelledby="price-tab-${c.id}" ${i ? 'hidden' : ''}>${priceTable(c, { heading: false })}${c.category.includes('especificos') ? '<p class="price-note">Os cursos de Redação e de Matemática são separados e têm o mesmo valor, em duas opções de pacote. Quer fazer os dois? Pergunte no atendimento.</p>' : ''}</div>`).join('')}</div>` : priceTable(list[0], { heading: false })}
+    ${list.length > 1 ? `<div class="price-switch" data-tab-group="prices"><div class="portal-tabs price-tabs" role="tablist" aria-label="Escolha a turma para ver os valores">${list.map((c, i) => `<button id="price-tab-${c.id}" role="tab" data-tab="preco-${c.id}" aria-controls="preco-${c.id}" aria-selected="${i === 0}" tabindex="${i === 0 ? '0' : '-1'}">${e(c.name)}</button>`).join('')}</div>${list.map((c, i) => `<div id="preco-${c.id}" role="tabpanel" aria-labelledby="price-tab-${c.id}" ${i ? 'hidden' : ''}>${priceTable(c, { heading: false })}${c.category.includes('especificos') ? '<p class="price-note">Redação e Matemática são cursos extensivos e separados, com o mesmo valor: turma online ou turma presencial (a presencial tem valor maior). Quer fazer os dois? Pergunte no atendimento.</p>' : ''}</div>`).join('')}</div>` : priceTable(list[0], { heading: false })}
   </div></section>`;
 }
 
@@ -165,14 +165,14 @@ export function conditionsSection() {
   return `<section class="lp-conditions" id="condicoes"><div class="container lp-conditions-inner">
     <div class="lp-conditions-copy">${active ? `<span class="lp-big-percent">33<span>%</span></span><div><span class="eyebrow">MATRÍCULAS ANTECIPADAS ATÉ ${e(site.campaign.deadlineLabel.replace(' de 2026', '').toUpperCase())}</span><h2>COM 33% DE DESCONTO.</h2>` : '<div><span class="eyebrow">CONDIÇÕES DE MATRÍCULA</span><h2>COMECE AGORA.</h2>'}
       <p>Faça agora a sua matrícula, comece o seu planejamento e a sua preparação de forma imediata, e inicie a sua trajetória para conquistar a vaga dos seus sonhos.</p>
-      <ul class="lp-conditions-list"><li>${icon('check')} À vista ou em ${installments} parcelas</li><li>${icon('check')} Preparação imediata após a matrícula</li><li>${icon('check')} Atendimento individual com Manu e Duda, do comercial</li></ul></div></div>
+      <ul class="lp-conditions-list">${active ? `<li>${icon('check')} Cupom <strong>${e(site.campaign.coupon)}</strong> no checkout: ${site.campaign.discount}% em qualquer turma</li>` : ''}<li>${icon('check')} À vista ou em ${installments} parcelas</li><li>${icon('check')} Preparação imediata após a matrícula</li><li>${icon('check')} Atendimento individual com Manu e Duda, do comercial</li></ul></div></div>
     <div class="lp-conditions-cta">${enrollButton('Marcar atendimento no WhatsApp', 'btn-white')}<span>Resposta da equipe comercial no horário de atendimento.</span></div>
   </div></section>`;
 }
 
 export function mentorsSection() {
   return `<section class="lp-section lp-mentors" id="mentorias"><div class="container">${sectionHead('MENTORIA INDIVIDUAL • EXCLUSIVA DO INFINITY', 'SEU MENTOR<br><span class="text-blue">CONHECE OS CAMINHOS.</span>', 'Três mentorias exclusivas, cada uma com a especialidade do seu mentor. Mentoria no Áurea é sempre individual.')}
-    <div class="lp-mentor-grid">${mentors.map(m => `<article class="lp-mentor theme-${m.theme}"><div class="lp-mentor-top">${m.photo ? `<img class="lp-mentor-photo" src="${e(m.photo)}" alt="Foto de ${e(m.name)}, ${e(m.role.toLowerCase())}" width="640" height="640" loading="lazy">` : `<span class="lp-mentor-initials" aria-hidden="true">${m.initials}</span>`}<span class="lp-mentor-area">${e(m.area)}</span></div><blockquote>“${e(m.line)}”</blockquote><h3>${e(m.name)}</h3><p>${e(m.role)}. ${e(m.bio)}</p></article>`).join('')}</div></div></section>`;
+    <div class="lp-mentor-grid">${mentors.map(m => `<article class="lp-mentor theme-${m.theme}"><div class="lp-mentor-top">${m.photo ? `<img class="lp-mentor-photo" src="${e(m.photo)}" alt="Foto de ${e(m.name)}, ${e(m.role.toLowerCase())}" width="640" height="640" loading="lazy">` : `<span class="lp-mentor-initials" aria-hidden="true">${m.initials}</span>`}<span class="lp-mentor-area">${e(m.area)}</span></div><blockquote>“${e(m.line)}”</blockquote><h3>${e(m.name)}</h3><p>${e(m.role)}. ${e(m.bio)}</p>${m.whatsapp ? `<a class="lp-mentor-wa" href="${e(personUrl(m.whatsapp, m.name.split(' ')[0]))}" target="_blank" rel="noopener noreferrer">${icon('whatsapp')}<span>Conversar com ${e(m.name.split(' ')[0])}</span></a>` : ''}</article>`).join('')}</div></div></section>`;
 }
 
 export function weeklyLiveSection() {
@@ -189,7 +189,7 @@ export function spaceSection() {
 
 export function teamCompactSection() {
   return `<section class="lp-section lp-team" id="equipe"><div class="container">${sectionHead('CONHEÇA A NOSSA EQUIPE', 'GENTE QUE<br><span class="text-blue">CAMINHA COM VOCÊ.</span>')}
-    <div class="lp-team-grid">${team.map(p => `<article class="${p.assistant ? 'is-assistant' : ''}">${p.photo ? `<img class="lp-team-photo" src="${e(p.photo)}" alt="Foto de ${e(p.name)}" width="640" height="640" loading="lazy">` : `<span class="lp-team-initials" aria-hidden="true">${p.assistant ? icon('spark') : p.initials}</span>`}<div><h3>${e(p.name)}</h3><p>${e(p.role)}${p.discipline ? `<br><small>${e(p.discipline)}</small>` : ''}</p>${p.assistant ? `<a class="lp-iara-link" href="${e(iaraUrl())}" target="_blank" rel="noopener noreferrer">${icon('whatsapp')} Tirar dúvida: ${e(site.iaraPhone)}</a>` : ''}</div></article>`).join('')}</div></div></section>`;
+    <div class="lp-team-grid">${team.map(p => `<article class="${p.assistant ? 'is-assistant' : ''}">${p.photo ? `<img class="lp-team-photo" src="${e(p.photo)}" alt="Foto de ${e(p.name)}" width="640" height="640" loading="lazy">` : `<span class="lp-team-initials" aria-hidden="true">${p.assistant ? icon('spark') : p.initials}</span>`}<div><h3>${e(p.name)}</h3><p>${e(p.role)}${p.discipline ? `<br><small>${e(p.discipline)}</small>` : ''}</p>${p.whatsapp ? `<a class="lp-iara-link" href="${e(personUrl(p.whatsapp, p.firstName))}" target="_blank" rel="noopener noreferrer">${icon('whatsapp')} Conversar com ${e(p.firstName)}</a>` : ''}${p.assistant ? `<a class="lp-iara-link" href="${e(iaraUrl())}" target="_blank" rel="noopener noreferrer">${icon('whatsapp')} Tirar dúvida: ${e(site.iaraPhone)}</a>` : ''}</div></article>`).join('')}</div></div></section>`;
 }
 
 export function finalCtaSection() {
