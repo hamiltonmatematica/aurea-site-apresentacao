@@ -267,3 +267,21 @@
 .lp-final-iara{font-size:.9375rem!important}
 .lp-final-iara a{color:#fff;font-weight:600;border-bottom:1px solid currentColor}
 .iara-banner .btn .icon{width:18px;height:18px}
+
+/* Faixa de aprovados */
+.lp-approved{overflow:hidden}
+.lp-approved-head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap}
+.lp-approved-head .lp-head{margin-bottom:40px}
+.lp-approved-head .text-link{margin-bottom:46px}
+.marquee{display:grid;gap:16px;mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);-webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
+.marquee-row{display:flex;width:max-content}
+.marquee-track{display:flex;gap:16px;padding-right:16px;animation:marquee 90s linear infinite}
+.marquee-row.is-reverse .marquee-track{animation-direction:reverse;animation-duration:100s}
+.marquee:hover .marquee-track{animation-play-state:paused}
+.marquee-track li{flex:none;width:220px}
+.marquee-track a{display:block;border-radius:14px;overflow:hidden;box-shadow:0 10px 24px #150f1d1f;transition:transform .25s}
+.marquee-track a:hover{transform:scale(1.04)}
+.marquee-track img{width:100%;height:auto}
+@keyframes marquee{to{transform:translateX(-100%)}}
+@media(max-width:760px){.marquee-track li{width:160px}.marquee-track,.marquee{gap:10px}.marquee-track{padding-right:10px}}
+@media(prefers-reduced-motion:reduce){.marquee-track{animation:none}.marquee-row{width:auto;overflow-x:auto}.marquee-track[aria-hidden]{display:none}}

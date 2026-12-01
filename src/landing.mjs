@@ -1,6 +1,7 @@
 // Blocos da página de matrículas 2027 (copy "Áurea Pré-Vestibular 2027").
-import { site, courses, plans, pricing, installments, mentors, approved, testimonials, weeklyLive, team, enrollMessage, campaignActive, contactUrl, iaraUrl } from './data.mjs';
+import { site, courses, plans, pricing, installments, mentors, testimonials, weeklyLive, team, enrollMessage, campaignActive, contactUrl, iaraUrl } from './data.mjs';
 import { e, icon } from './components.mjs';
+import { approvedPosts } from './approved-list.mjs';
 
 export const courseCopy = {
   'enem-med': {
@@ -79,13 +80,11 @@ export function heroSection() {
 }
 
 export function approvedSection() {
-  const photos = approved.length
-    ? approved.map(a => `<figure class="lp-approved-card"><img src="${e(a.photo)}" alt="${e(a.name)}" loading="lazy" width="480" height="600"><figcaption><strong>${e(a.name)}</strong><span>${e(a.result)}</span></figcaption></figure>`).join('')
-    : Array.from({ length: 4 }, () => `<div class="lp-approved-card is-empty" aria-hidden="true">${icon('people')}<span>Foto do aprovado</span></div>`).join('');
-  const quote = testimonials[0]
-    ? `<figure class="lp-quote"><blockquote>“${e(testimonials[0].quote)}”</blockquote><figcaption><strong>${e(testimonials[0].name)}</strong> · ${e(testimonials[0].result)}</figcaption></figure>`
-    : '<figure class="lp-quote is-empty"><blockquote>Depoimento de aluno aprovado.</blockquote><figcaption>Nome · curso e universidade</figcaption></figure>';
-  return `<section class="lp-section lp-approved" id="aprovados"><div class="container">${sectionHead('FALA, APROVADO', 'O PRÓXIMO<br><span class="text-blue">PODE SER VOCÊ.</span>')}<div class="lp-approved-grid">${photos}</div>${quote}</div></section>`;
+  const card = ([name, course, school, code]) => `<li><a href="https://www.instagram.com/p/${code}/" target="_blank" rel="noopener noreferrer" tabindex="-1"><img src="/assets/images/aprovados/${code}.webp" alt="${e(name)}, aprovação em ${e(course)}${school ? ` (${e(school)})` : ''}" width="440" height="440" loading="lazy" decoding="async"></a></li>`;
+  const rows = [approvedPosts.filter((_, i) => i % 2 === 0), approvedPosts.filter((_, i) => i % 2 === 1)];
+  const medicine = approvedPosts.filter(a => a[1] === 'Medicina').length;
+  return `<section class="lp-section lp-approved" id="aprovados"><div class="container lp-approved-head">${sectionHead('FALA, APROVADO', 'O PRÓXIMO<br><span class="text-blue">PODE SER VOCÊ.</span>', `${approvedPosts.length} aprovações recentes de alunos do Áurea, ${medicine} delas em Medicina. Unimontes, UFVJM, UFOP, UFV, UNIFEI e muito mais.`)}<a class="text-link" href="${site.instagram}" target="_blank" rel="noopener noreferrer">Ver todos no Instagram</a></div>
+    <div class="marquee" aria-label="Alunos aprovados do Áurea">${rows.map((row, r) => `<div class="marquee-row${r ? ' is-reverse' : ''}"><ul class="marquee-track">${row.map(card).join('')}</ul><ul class="marquee-track" aria-hidden="true">${row.map(card).join('').replaceAll(' alt="', ' data-alt="').replaceAll('<img ', '<img alt="" ')}</ul></div>`).join('')}</div></section>`;
 }
 
 export function ecosystemSection() {
