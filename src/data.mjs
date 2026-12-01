@@ -13,7 +13,7 @@ export const site = {
   // Checkout de matrícula. Cada turma + pacote vira /aurea/<turma>-<pacote>-2027.
   // A campanha é o cupom site.campaign.coupon, cadastrado no checkout com o mesmo % e a mesma data.
   checkout: 'https://checkoutaurea.vercel.app/aurea',
-  domain: '',
+  domain: 'https://aureavestibulares.com.br',
   campaign: { enabled: true, discount: 33, coupon: 'AUREA33', deadline: '2026-12-31T23:59:59-03:00', deadlineLabel: '31 de dezembro de 2026' },
 };
 
