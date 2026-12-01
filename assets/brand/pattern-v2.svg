@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Camada_1" data-name="Camada 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1752.87 1108.95">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #150f1d;
+      }
+
+      .cls-2 {
+        fill: #ff5b05;
+      }
+    </style>
+  </defs>
+  <circle class="cls-1" cx="466.92" cy="642.03" r="466.92"/>
+  <circle class="cls-2" cx="692.01" cy="480.88" r="288.58"/>
+  <circle class="cls-2" cx="1464.29" cy="288.58" r="288.58"/>
+  <circle class="cls-1" cx="1225.88" cy="517.29" r="178.35"/>
+</svg>
