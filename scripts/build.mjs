@@ -15,7 +15,7 @@ export async function build() {
   await rm(path.join(dist, 'assets'), { recursive: true, force: true });
   await cp(path.join(root, 'assets'), path.join(dist, 'assets'), { recursive: true });
   await mkdir(path.join(dist, 'js'), { recursive: true });
-  for (const file of ['app.mjs', 'data.mjs', 'search.mjs', 'shader-cards.mjs']) await cp(path.join(root, 'src', file), path.join(dist, 'js', file));
+  for (const file of ['app.mjs', 'data.mjs', 'pixel.mjs', 'search.mjs', 'shader-cards.mjs']) await cp(path.join(root, 'src', file), path.join(dist, 'js', file));
   for (const file of ['styles.css', 'portal.css', 'landing.css']) await cp(path.join(root, 'src', file), path.join(dist, file));
   for (const page of pages) {
     const file = page.path.endsWith('.html') ? path.join(dist, page.path) : path.join(dist, page.path, 'index.html');

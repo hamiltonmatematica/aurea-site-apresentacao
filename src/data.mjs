@@ -14,6 +14,7 @@ export const site = {
   // A campanha é o cupom site.campaign.coupon, cadastrado no checkout com o mesmo % e a mesma data.
   checkout: 'https://checkoutaurea.vercel.app/aurea',
   domain: 'https://aureavestibulares.com.br',
+  metaPixel: '820138179681824', // Pixel da Meta (anúncios)
   campaign: { enabled: true, discount: 33, coupon: 'AUREA33', deadline: '2026-12-31T23:59:59-03:00', deadlineLabel: '31 de dezembro de 2026' },
 };
 
