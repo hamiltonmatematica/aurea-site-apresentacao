@@ -7,6 +7,8 @@ export const site = {
   email: 'aureavestibulares@gmail.com',
   // Preencher somente com os destinos oficiais confirmados pela equipe.
   whatsapp: '553832133244',
+  // Iara: assistente 24 horas para dúvidas sobre o Áurea.
+  iaraWhatsapp: '553884366953', iaraPhone: '(38) 8436-6953',
   studentPortal: '',
   domain: '',
   campaign: { enabled: true, discount: 33, deadline: '2026-12-31T23:59:59-03:00', deadlineLabel: '31 de dezembro de 2026' },
@@ -71,21 +73,39 @@ export const courses = [
     ],
   },
   {
-    id: 'redacao-matematica', name: 'Redação e Matemática', short: 'REDAÇÃO + MATEMÁTICA', theme: 'light', category: ['especificos'],
-    eyebrow: 'FOCO ONDE VOCÊ PRECISA EVOLUIR', title: ['REDAÇÃO +', 'MATEMÁTICA.'],
-    intro: 'Duas disciplinas. Mais espaço para a sua evolução.',
-    description: 'Redação com Alysson Luiz e Matemática com Hamilton Vinícius. Faça os cursos separadamente ou combine as duas disciplinas em um pacote.',
-    cardDescription: 'Cursos específicos com Alysson Luiz e Hamilton Vinícius. Separados ou em combo.',
-    audience: 'Para quem precisa fortalecer a escrita, a base matemática ou combinar as duas disciplinas com acompanhamento.',
-    start: 'Matemática às quartas, das 14h às 17h. Redação às quintas, das 17h às 19h. Presencial e online.', startShort: 'QUA 14H • QUI 17H',
-    workload: 'Organização de estudos de acordo com o curso e a sua rotina.',
+    id: 'redacao', name: 'Redação', short: 'REDAÇÃO', theme: 'light', category: ['especificos'],
+    eyebrow: 'CURSO ESPECÍFICO DE REDAÇÃO', title: ['REDAÇÃO.'],
+    intro: 'Escreva, receba a correção e reescreva com quem conhece o caminho.',
+    description: 'Curso de Redação com o professor Alysson Luiz: aulas ao vivo às quintas, das 17h às 19h, presencial e online, com correção semanal com professor e com IA.',
+    cardDescription: 'Redação com o professor Alysson Luiz. Quintas, das 17h às 19h, presencial e online.',
+    audience: 'Para quem quer evoluir na escrita para o Enem, a Unimontes e outros vestibulares e concursos.',
+    start: 'Quintas, das 17h às 19h. Presencial e online.', startShort: 'QUINTAS • 17H ÀS 19H',
+    workload: 'Aula ao vivo semanal e produção de textos de acordo com a sua rotina.',
     mentorship: 'Orientação a partir do Relatório de Estudos e Perfil Preparatório.',
-    complete: '4 por curso', compact: 'Não previsto no briefing', correction: '1 com professor + 2 com IA, por semana', revision: 'Conforme o planejamento do curso',
-    highlights: [['2', 'cursos, juntos ou separados'], ['Semanal', 'aula ao vivo'], ['4', 'simulados por curso'], ['200 mil', 'questões no banco']],
+    complete: '4', compact: 'Não previsto', correction: '1 com professor + 2 com IA, por semana', revision: 'Conforme o planejamento do curso',
+    highlights: [['Quintas', '17h às 19h'], ['1x', 'correção com professor por semana'], ['2x', 'correção com IA por semana'], ['4', 'simulados completos']],
     features: [
-      { title: 'Redação com Alysson Luiz', icon: 'pen', items: ['Videoaulas de Redação', 'Aulas ao vivo às quintas, das 17h às 19h, presenciais e online', '1 correção por semana com professor', '2 correções por semana com IA', 'Fala Áurea em repertório de Redação, podcast semanal'] },
-      { title: 'Matemática com Hamilton Vinícius', icon: 'math', items: ['Videoaulas de Matemática', 'Aulas ao vivo às quartas, das 14h às 17h, presenciais e online', 'Conteúdo teórico para construir e aprofundar sua base', 'Banco com 200 mil questões e gerador de testes'] },
-      { title: 'Estrutura dos cursos', icon: 'book', items: ['Relatório de Estudos e Perfil Preparatório', '4 simulados completos de cada curso', 'Capítulos de conteúdo teórico das duas disciplinas', 'Cursos disponíveis separadamente ou em pacote combinado'] },
+      { title: 'Redação com Alysson Luiz', icon: 'pen', items: ['Videoaulas de Redação', 'Aulas ao vivo às quintas, das 17h às 19h, presenciais e online', 'Capítulos de conteúdo teórico de Redação', 'Fala Áurea em repertório de Redação, podcast semanal'] },
+      { title: 'Treino e correção', icon: 'target', items: ['4 simulados completos de Redação', '1 correção por semana com professor', '2 correções por semana com IA'] },
+      { title: 'Seu ponto de partida', icon: 'compass', items: ['Relatório de Estudos e Perfil Preparatório'] },
+    ],
+  },
+  {
+    id: 'matematica', name: 'Matemática', short: 'MATEMÁTICA', theme: 'orange', category: ['especificos'],
+    eyebrow: 'CURSO ESPECÍFICO DE MATEMÁTICA', title: ['MATEMÁTICA.'],
+    intro: 'Base sólida, muita questão e segurança para a prova.',
+    description: 'Curso de Matemática com o professor Hamilton Vinícius: aulas ao vivo às quartas, das 14h às 17h, presencial e online, com banco de 200 mil questões.',
+    cardDescription: 'Matemática com o professor Hamilton Vinícius. Quartas, das 14h às 17h, presencial e online.',
+    audience: 'Para quem quer construir ou fortalecer a base em Matemática para vestibulares e concursos.',
+    start: 'Quartas, das 14h às 17h. Presencial e online.', startShort: 'QUARTAS • 14H ÀS 17H',
+    workload: 'Aula ao vivo semanal e prática em questões de acordo com a sua rotina.',
+    mentorship: 'Orientação a partir do Relatório de Estudos e Perfil Preparatório.',
+    complete: '4', compact: 'Não previsto', correction: 'Não se aplica', revision: 'Conforme o planejamento do curso',
+    highlights: [['Quartas', '14h às 17h'], ['200 mil', 'questões no banco'], ['4', 'simulados completos'], ['Ao vivo', 'presencial e online']],
+    features: [
+      { title: 'Matemática com Hamilton Vinícius', icon: 'math', items: ['Videoaulas de Matemática', 'Aulas ao vivo às quartas, das 14h às 17h, presenciais e online', 'Capítulos de conteúdo teórico de Matemática'] },
+      { title: 'Prática', icon: 'target', items: ['4 simulados completos de Matemática', 'Banco com 200 mil questões e gerador de testes'] },
+      { title: 'Seu ponto de partida', icon: 'compass', items: ['Relatório de Estudos e Perfil Preparatório'] },
     ],
   },
 ];
@@ -103,7 +123,8 @@ export const pricing = {
   'enem-med': { infinity: ['1.999,00', '383,00'], select: ['1.399,00', '268,00'], smart: ['999,00', '191,00'], hybrid: ['2.999,00', '574,00'] },
   'unimontes-pro': { infinity: ['1.799,00', '344,00'], select: ['1.299,00', '248,00'], smart: ['999,00', '191,00'], hybrid: ['2.599,00', '498,00'] },
   'mix-enem-unimontes': { infinity: ['2.499,00', '478,00'], select: ['2.199,00', '421,00'], smart: ['1.699,00', '325,00'], hybrid: ['2.999,00', '574,00'] },
-  'redacao-matematica': { infinity: ['999,00', '191,00'], hybrid: ['1.299,00', '248,00'] },
+  redacao: { infinity: ['999,00', '191,00'], hybrid: ['1.299,00', '248,00'] },
+  matematica: { infinity: ['999,00', '191,00'], hybrid: ['1.299,00', '248,00'] },
 };
 
 export const enrollMessage = 'Olá! Gostaria de marcar um atendimento para matrícula e conhecer o Áurea.';
@@ -132,7 +153,7 @@ export const journey = [
 export const faq = [
   ['Preciso esperar as aulas começarem para estudar?', 'Não precisa esperar. Depois da matrícula, a preparação já começa com diagnóstico e planejamento. As aulas do Enem Med começam em 1º de fevereiro de 2027 e as do Unimontes Pró em 1º de março de 2027. O calendário dos demais cursos pode ser consultado com a equipe.'],
   ['O Áurea é online ou presencial?', 'A preparação combina recursos digitais e opções presenciais. Você encontra videoaulas, aulas ao vivo e acompanhamento online. O pacote Hybrid Experience inclui também ambiente de estudos, lives e cursos presenciais de Matemática e Redação. Consulte com a equipe a disponibilidade, os horários e a unidade das atividades do seu pacote.'],
-  ['Qual turma é indicada para mim?', 'Enem Med tem foco no Enem. Unimontes Pró é voltada ao vestibular da Unimontes. O Mix combina as duas preparações. Os cursos de Redação e Matemática atendem quem busca aprofundamento nessas disciplinas. O Raio-X Áurea oferece uma orientação inicial para ajudar nessa escolha.'],
+  ['Qual turma é indicada para mim?', 'Enem Med tem foco no Enem. Unimontes Pró é voltada ao vestibular da Unimontes. O Mix combina as duas preparações. Os cursos de Redação e de Matemática são separados e atendem quem busca aprofundamento em cada disciplina. O Raio-X Áurea oferece uma orientação inicial para ajudar nessa escolha.'],
   ['Posso fazer só Redação ou só Matemática?', 'Sim. Os cursos com Alysson Luiz e Hamilton Vinícius podem ser feitos separadamente ou em um pacote com as duas disciplinas. Matemática acontece às quartas, das 14h às 17h, e Redação às quintas, das 17h às 19h, presencial e online.'],
   ['Como funciona o acompanhamento?', 'As turmas completas preveem relatórios semanais, lives quinzenais de orientação e mentorias mensais. O Mix inclui ainda atendimento individualizado quinzenal pelo LigaMed. A disponibilidade de cada serviço depende da turma e do pacote contratados.'],
   ['O teste de perfil é o simulado diagnóstico?', 'São etapas diferentes. O Raio-X Áurea é uma orientação inicial baseada nas suas respostas sobre objetivo e rotina. Ele sugere uma turma e primeiros passos. O simulado diagnóstico faz parte da preparação após a matrícula e permite uma análise acadêmica mais completa com a equipe.'],
@@ -162,6 +183,10 @@ export function campaignActive(now = new Date()) {
   return site.campaign.enabled && now.getTime() <= new Date(site.campaign.deadline).getTime();
 }
 
+export function iaraUrl(message = 'Olá, Iara! Tenho uma dúvida sobre o Áurea.') {
+  return `https://wa.me/${site.iaraWhatsapp}?text=${encodeURIComponent(message)}`;
+}
+
 export function contactUrl(message = '') {
   if (/^\d{10,15}$/.test(site.whatsapp)) return `https://wa.me/${site.whatsapp}${message ? `?text=${encodeURIComponent(message)}` : ''}`;
   return site.instagramChat;
@@ -171,7 +196,7 @@ export function getProfile(answers) {
   for (const question of questions) {
     if (!question.options.some(([value]) => value === answers[question.id])) throw new TypeError(`Resposta inválida para ${question.id}`);
   }
-  const ids = { enem: 'enem-med', unimontes: 'unimontes-pro', mix: 'mix-enem-unimontes', specific: 'redacao-matematica' };
+  const ids = { enem: 'enem-med', unimontes: 'unimontes-pro', mix: 'mix-enem-unimontes', specific: answers.focus === 'math' ? 'matematica' : 'redacao' };
   const course = courses.find(c => c.id === ids[answers.goal]);
   const minutes = { '1': 45, '2': 90, '4': 180, '6': 300 }[answers.hours];
   const practiceShare = answers.stage === 'practicing' ? 0.5 : 0.35;
@@ -188,7 +213,7 @@ export function getProfile(answers) {
   return {
     course,
     headline: answers.stage === 'practicing' ? 'Seu próximo passo é estudar com mais direção.' : 'Seu caminho pode começar com um passo possível.',
-    reason: { enem: 'Você escolheu o Enem como objetivo. O Enem Med reúne preparação, prática e acompanhamento voltados a essa prova.', unimontes: 'Você escolheu a Unimontes. A turma Pró considera as áreas e o modelo de redação desse vestibular.', mix: 'Você quer conciliar Enem e Unimontes. O Mix integra as duas preparações em um calendário ajustado ao seu perfil.', specific: 'Você quer aprofundar disciplinas específicas. Os cursos de Redação e Matemática podem ser feitos separadamente ou em combo.' }[answers.goal],
+    reason: { enem: 'Você escolheu o Enem como objetivo. O Enem Med reúne preparação, prática e acompanhamento voltados a essa prova.', unimontes: 'Você escolheu a Unimontes. A turma Pró considera as áreas e o modelo de redação desse vestibular.', mix: 'Você quer conciliar Enem e Unimontes. O Mix integra as duas preparações em um calendário ajustado ao seu perfil.', specific: 'Você quer aprofundar disciplinas específicas. Redação e Matemática são cursos separados: escolha um ou faça os dois.' }[answers.goal],
     priority: priorities[answers.challenge][0],
     steps: [priorities[answers.challenge][1], focus, 'Ao se matricular, leve esse ponto de partida à equipe e ajuste o plano a partir do simulado diagnóstico.'],
     blocks: [['Conteúdo', study], ['Questões e prática', practice], ['Revisão dos erros', review]],

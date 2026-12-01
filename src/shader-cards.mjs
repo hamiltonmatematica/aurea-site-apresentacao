@@ -6,7 +6,8 @@ const palettes = {
   'enem-med': { colors: ['#0b0066', '#2000f5', '#6b5cff', '#c9c2ff'], shape: 0, scale: 9, swirl: 0.7 },
   'unimontes-pro': { colors: ['#5c1c00', '#ff5b05', '#ff8f45', '#ffd9c2'], shape: 1, scale: 12, swirl: 0.9 },
   'mix-enem-unimontes': { colors: ['#150f1d', '#2000f5', '#ff5b05', '#8f84ff'], shape: 0, scale: 10, swirl: 0.8 },
-  'redacao-matematica': { colors: ['#150f1d', '#3b2bd9', '#9d93ff', '#efedff'], shape: 1, scale: 13, swirl: 0.75 },
+  redacao: { colors: ['#150f1d', '#3b2bd9', '#9d93ff', '#efedff'], shape: 1, scale: 13, swirl: 0.75 },
+  matematica: { colors: ['#150f1d', '#c24100', '#ff5b05', '#2000f5'], shape: 0, scale: 12, swirl: 0.8 },
   infinity: { colors: ['#0b0066', '#2000f5', '#ff5b05', '#7d70ff'], shape: 1, scale: 11, swirl: 0.85 },
 };
 

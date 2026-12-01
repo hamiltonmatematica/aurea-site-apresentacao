@@ -5,9 +5,10 @@ import { getProfile, questions, campaignActive, contactUrl } from '../src/data.m
 const base = { goal: 'enem', stage: 'starting', hours: '2', challenge: 'planning', format: 'digital', focus: 'all' };
 
 test('cada objetivo indica uma preparação compatível', () => {
-  for (const [goal, expected] of [['enem', 'enem-med'], ['unimontes', 'unimontes-pro'], ['mix', 'mix-enem-unimontes'], ['specific', 'redacao-matematica']]) {
+  for (const [goal, expected] of [['enem', 'enem-med'], ['unimontes', 'unimontes-pro'], ['mix', 'mix-enem-unimontes'], ['specific', 'redacao']]) {
     assert.equal(getProfile({ ...base, goal }).course.id, expected);
   }
+  assert.equal(getProfile({ ...base, goal: 'specific', focus: 'math' }).course.id, 'matematica');
 });
 
 test('todas as combinações mantêm um bloco diário possível, sem nota ou previsão de aprovação', () => {

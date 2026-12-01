@@ -1,4 +1,4 @@
-import { site, courses, campaignActive, contactUrl, enrollMessage } from './data.mjs';
+import { site, courses, campaignActive, contactUrl, enrollMessage, iaraUrl } from './data.mjs';
 import { e, icon, courseLink } from './components.mjs';
 
 // Menu direto: poucos destinos, todos visíveis, sem submenus.
@@ -55,7 +55,7 @@ export function footer() {
     ['Sua preparação', [['Pacotes e valores', '/pacotes/'], ['Como funciona', '/metodologia/'], ['Mentorias', '/mentorias/'], ['Digital e presencial', '/preparacao-hibrida/'], ['Raio X Áurea', '/raio-x/'], ['Calendário', '/calendario/']]],
     ['Para explorar', [['Materiais e guias', '/materiais/'], ['Fala Áurea', '/fala-aurea/'], ['Perguntas frequentes', '/duvidas/'], ['Privacidade', '/privacidade/']]],
   ];
-  return `<footer class="site-footer portal-footer"><div class="container"><div class="footer-main"><div class="footer-brand"><a href="/" aria-label="Áurea, início"><img src="/assets/brand/logo-white.svg" alt="Áurea, cursos e pré-vestibular" width="233" height="51" loading="lazy"></a><p>A trajetória é sua.<br>A gente constrói com você.</p><a class="social-link" href="${site.instagram}" target="_blank" rel="noopener noreferrer">${icon('instagram')} @aureavestibulares</a><a class="footer-phone" href="${contactUrl()}" target="_blank" rel="noopener noreferrer">(38) 3213-3244</a></div>${columns.map(([title, links]) => `<div class="footer-column"><h2>${title}</h2>${links.map(([label, href]) => `<a href="${href}">${e(label)}</a>`).join('')}</div>`).join('')}</div><div class="footer-bottom"><p>© ${new Date().getFullYear()} Áurea Pré-Vestibular. Todos os direitos reservados.</p><a href="mailto:${site.email}">${site.email}</a><span>Feito para trajetórias únicas.</span></div></div></footer>`;
+  return `<footer class="site-footer portal-footer"><div class="container"><div class="footer-main"><div class="footer-brand"><a href="/" aria-label="Áurea, início"><img src="/assets/brand/logo-white.svg" alt="Áurea, cursos e pré-vestibular" width="233" height="51" loading="lazy"></a><p>A trajetória é sua.<br>A gente constrói com você.</p><a class="social-link" href="${site.instagram}" target="_blank" rel="noopener noreferrer">${icon('instagram')} @aureavestibulares</a><a class="footer-phone" href="${contactUrl()}" target="_blank" rel="noopener noreferrer">(38) 3213-3244</a><a class="footer-phone" href="${iaraUrl()}" target="_blank" rel="noopener noreferrer">Iara, assistente 24h: ${site.iaraPhone}</a></div>${columns.map(([title, links]) => `<div class="footer-column"><h2>${title}</h2>${links.map(([label, href]) => `<a href="${href}">${e(label)}</a>`).join('')}</div>`).join('')}</div><div class="footer-bottom"><p>© ${new Date().getFullYear()} Áurea Pré-Vestibular. Todos os direitos reservados.</p><a href="mailto:${site.email}">${site.email}</a><span>Feito para trajetórias únicas.</span></div></div></footer>`;
 }
 
 export function dialogs() {

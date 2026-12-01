@@ -1,5 +1,5 @@
 // Blocos da página de matrículas 2027 (copy "Áurea Pré-Vestibular 2027").
-import { site, courses, plans, pricing, installments, mentors, approved, testimonials, weeklyLive, team, enrollMessage, campaignActive, contactUrl } from './data.mjs';
+import { site, courses, plans, pricing, installments, mentors, approved, testimonials, weeklyLive, team, enrollMessage, campaignActive, contactUrl, iaraUrl } from './data.mjs';
 import { e, icon } from './components.mjs';
 
 export const courseCopy = {
@@ -30,14 +30,23 @@ export const courseCopy = {
     platform: 'Plataforma Mix Enem + Unimontes',
     services: ['Simulado diagnóstico', 'Relatório de Estudos e Perfil Preparatório', 'Videoaulas', 'Aulas online quinzenais (também presenciais)', 'Cursos de Redação e Matemática semanal (online ou presenciais)', '12 simulados completos e 12 simulados compactos', 'Capítulos de conteúdo teórico em todas as disciplinas', 'Fichas-resumo ao final de cada conteúdo', 'Fala Áurea: Geopolítica e Repertório de Redação (podcast semanal)', 'Relatórios semanais de desempenho', 'Sistema de Preparação Diária em Plataforma (6 horas por dia Enem e 4 horas Unimontes)', 'Correção de Redação com professor: 1x por semana', 'Correção de Redação com IA: 2x por semana', 'Lives quinzenais de orientação de estudos e acompanhamento de turmas', 'Mentora LigaMed: mentorias mensais de planejamento de estudos, método e desempenho em simulados', 'Banco com 200 mil questões e gerador de testes', 'Revisa Enem 30 dias e Revisa Unimontes 30 dias'],
   },
-  'redacao-matematica': {
-    kicker: 'CURSOS ESPECÍFICOS', words: 'REDAÇÃO + MATEMÁTICA',
-    tagline: '2 cursos para 2 das principais disciplinas.',
-    sub: 'Redação com o professor Alysson Luiz. Matemática com o professor Hamilton Vinícius.',
-    lead: 'Cursos específicos para 2 das principais disciplinas dos vestibulares e concursos do país. Faça separadamente ou em pacote com as duas disciplinas.',
-    facts: [['Matemática', 'Quartas, 14h–17h'], ['Redação', 'Quintas, 17h–19h']],
-    platform: 'Plataforma Redação e Matemática',
-    services: ['Relatório de Estudos e Perfil Preparatório', 'Videoaulas', 'Matemática ao vivo com Hamilton: quartas, das 14h às 17h (presencial e online)', 'Redação ao vivo com Alysson: quintas, das 17h às 19h (presencial e online)', '4 simulados completos de cada curso', 'Capítulos de conteúdo teórico para as duas disciplinas', 'Fala Áurea em Repertório de Redação (podcast semanal)', 'Correção de Redação com professor: 1x por semana', 'Correção de Redação com IA: 2x por semana', 'Banco com 200 mil questões e gerador de testes'],
+  redacao: {
+    kicker: 'CURSO DE REDAÇÃO', words: 'REDAÇÃO',
+    tagline: 'Com o professor Alysson Luiz.',
+    sub: 'Escreva toda semana e receba a correção.',
+    lead: 'Curso específico de Redação para vestibulares e concursos. Aula ao vivo semanal, presencial e online, com correção com professor e com IA toda semana.',
+    facts: [['Aulas', 'Quintas, 17h–19h'], ['Formato', 'Presencial e online']],
+    platform: 'Plataforma de Redação',
+    services: ['Relatório de Estudos e Perfil Preparatório', 'Videoaulas de Redação', 'Aula ao vivo com Alysson: quintas, das 17h às 19h (presencial e online)', '4 simulados completos de Redação', 'Capítulos de conteúdo teórico de Redação', 'Fala Áurea em Repertório de Redação (podcast semanal)', 'Correção de Redação com professor: 1x por semana', 'Correção de Redação com IA: 2x por semana'],
+  },
+  matematica: {
+    kicker: 'CURSO DE MATEMÁTICA', words: 'MATEMÁTICA',
+    tagline: 'Com o professor Hamilton Vinícius.',
+    sub: 'Base, prática e segurança para a prova.',
+    lead: 'Curso específico de Matemática para vestibulares e concursos. Aula ao vivo semanal, presencial e online, com banco de 200 mil questões para praticar.',
+    facts: [['Aulas', 'Quartas, 14h–17h'], ['Formato', 'Presencial e online']],
+    platform: 'Plataforma de Matemática',
+    services: ['Relatório de Estudos e Perfil Preparatório', 'Videoaulas de Matemática', 'Aula ao vivo com Hamilton: quartas, das 14h às 17h (presencial e online)', '4 simulados completos de Matemática', 'Capítulos de conteúdo teórico de Matemática', 'Banco com 200 mil questões e gerador de testes'],
   },
 };
 
@@ -59,7 +68,7 @@ export function heroSection() {
       <div class="lp-actions"><a class="btn btn-white" href="#turmas">Escolher minha turma</a>${enrollButton('Marcar atendimento', 'btn-orange')}</div>
     </div>
     <div class="lp-hero-photo"><img src="/assets/images/estudante.webp" alt="Estudante do Áurea fazendo anotações ao lado do computador" width="1400" height="933" fetchpriority="high">
-      ${testimonials[0] ? `<figure class="lp-hero-quote"><blockquote>“${e(testimonials[0].quote)}”</blockquote><figcaption><strong>${e(testimonials[0].name)}</strong> ${e(testimonials[0].result)}</figcaption></figure>` : `<div class="lp-hero-quote"><span class="eyebrow">FALA, APROVADO</span><p>A trajetória é sua. A gente constrói com você.</p></div>`}
+      ${testimonials[0] ? `<figure class="lp-hero-quote"><blockquote>“${e(testimonials[0].quote)}”</blockquote><figcaption><strong>${e(testimonials[0].name)}</strong> ${e(testimonials[0].result)}</figcaption></figure>` : `<div class="lp-hero-quote"><span class="eyebrow">FALA, PRÓXIMO APROVADO</span><p>A trajetória é sua. A gente constrói com você.</p></div>`}
     </div>
   </div>
   <nav class="container lp-quick" aria-label="Atalhos da matrícula">
@@ -127,13 +136,13 @@ export function shaderCourseCard(course) {
 }
 
 export function coursesSection() {
-  return `<section class="lp-section lp-courses" id="turmas"><div class="container">${sectionHead('TURMAS 2027', 'ESCOLHA A SUA<br><span class="text-blue">TURMA.</span>', 'Clique na turma para ver tudo o que está incluído, os pacotes e os valores.')}
+  return `<section class="lp-section lp-courses" id="turmas"><div class="container">${sectionHead('TURMAS 2027', 'ESCOLHA A SUA<br><span class="text-blue">TURMA.</span>', 'Clique na turma ou no curso para ver tudo o que está incluído, os pacotes e os valores.')}
     <div class="shader-grid">${courses.map(shaderCourseCard).join('')}</div></div></section>`;
 }
 
 export function priceTable(course, { heading = true } = {}) {
   const rows = plans.filter(p => pricing[course.id][p.id]);
-  const isSpecific = course.id === 'redacao-matematica';
+  const isSpecific = course.category.includes('especificos');
   return `<div class="price-table">${heading ? `<h3 class="price-table-title">${e(course.name)}</h3>` : ''}${rows.map(p => {
     const [cash, part] = pricing[course.id][p.id];
     const featured = p.id === 'infinity';
@@ -149,7 +158,7 @@ export function packagesSection({ courseId = '' } = {}) {
   const list = courseId ? courses.filter(c => c.id === courseId) : courses;
   return `<section class="lp-section lp-packages" id="pacotes"><div class="container">${sectionHead('TABELA DE INVESTIMENTOS 2027', '4 PACOTES<br><span class="text-blue">PARA CADA TURMA.</span>', 'Você decide quanto pode investir e quais são as principais soluções para a sua preparação.')}
     <div class="plan-explain">${plans.map(p => `<article class="${p.id === 'infinity' ? 'is-featured' : ''}"><span class="plan-explain-tag">${e(p.tag)}</span><h3>${e(p.name)}</h3><p>${e(p.description)}</p>${p.id !== 'hybrid' ? `<strong>${p.count} <small>${e(p.label)}</small></strong>` : `<strong>Digital <small>+ presencial</small></strong>`}</article>`).join('')}</div>
-    ${list.length > 1 ? `<div class="price-switch" data-tab-group="prices"><div class="portal-tabs price-tabs" role="tablist" aria-label="Escolha a turma para ver os valores">${list.map((c, i) => `<button id="price-tab-${c.id}" role="tab" data-tab="preco-${c.id}" aria-controls="preco-${c.id}" aria-selected="${i === 0}" tabindex="${i === 0 ? '0' : '-1'}">${e(c.name)}</button>`).join('')}</div>${list.map((c, i) => `<div id="preco-${c.id}" role="tabpanel" aria-labelledby="price-tab-${c.id}" ${i ? 'hidden' : ''}>${priceTable(c, { heading: false })}${c.id === 'redacao-matematica' ? '<p class="price-note">Os cursos de Redação e Matemática não têm os quatro pacotes. Faça separadamente ou combine as duas disciplinas: confirme a opção no atendimento.</p>' : ''}</div>`).join('')}</div>` : priceTable(list[0], { heading: false })}
+    ${list.length > 1 ? `<div class="price-switch" data-tab-group="prices"><div class="portal-tabs price-tabs" role="tablist" aria-label="Escolha a turma para ver os valores">${list.map((c, i) => `<button id="price-tab-${c.id}" role="tab" data-tab="preco-${c.id}" aria-controls="preco-${c.id}" aria-selected="${i === 0}" tabindex="${i === 0 ? '0' : '-1'}">${e(c.name)}</button>`).join('')}</div>${list.map((c, i) => `<div id="preco-${c.id}" role="tabpanel" aria-labelledby="price-tab-${c.id}" ${i ? 'hidden' : ''}>${priceTable(c, { heading: false })}${c.category.includes('especificos') ? '<p class="price-note">Os cursos de Redação e de Matemática são separados e têm o mesmo valor, em duas opções de pacote. Quer fazer os dois? Pergunte no atendimento.</p>' : ''}</div>`).join('')}</div>` : priceTable(list[0], { heading: false })}
   </div></section>`;
 }
 
@@ -182,9 +191,9 @@ export function spaceSection() {
 
 export function teamCompactSection() {
   return `<section class="lp-section lp-team" id="equipe"><div class="container">${sectionHead('CONHEÇA A NOSSA EQUIPE', 'GENTE QUE<br><span class="text-blue">CAMINHA COM VOCÊ.</span>')}
-    <div class="lp-team-grid">${team.map(p => `<article class="${p.assistant ? 'is-assistant' : ''}"><span class="lp-team-initials" aria-hidden="true">${p.assistant ? icon('spark') : p.initials}</span><div><h3>${e(p.name)}</h3><p>${e(p.role)}${p.discipline ? `<br><small>${e(p.discipline)}</small>` : ''}</p></div></article>`).join('')}</div></div></section>`;
+    <div class="lp-team-grid">${team.map(p => `<article class="${p.assistant ? 'is-assistant' : ''}"><span class="lp-team-initials" aria-hidden="true">${p.assistant ? icon('spark') : p.initials}</span><div><h3>${e(p.name)}</h3><p>${e(p.role)}${p.discipline ? `<br><small>${e(p.discipline)}</small>` : ''}</p>${p.assistant ? `<a class="lp-iara-link" href="${e(iaraUrl())}" target="_blank" rel="noopener noreferrer">${icon('whatsapp')} Tirar dúvida: ${e(site.iaraPhone)}</a>` : ''}</div></article>`).join('')}</div></div></section>`;
 }
 
 export function finalCtaSection() {
-  return `<section class="lp-final"><div class="container lp-final-inner"><img src="/assets/brand/symbol.svg" alt="" width="72" height="72" aria-hidden="true"><h2>SUA VAGA<br>COMEÇA AQUI.</h2><p>Fale com a Manu e a Duda, do nosso comercial, e escolha a turma e o pacote certos para você.</p><div class="lp-actions">${enrollButton('Marcar atendimento', 'btn-orange')}<a class="btn btn-white" href="#turmas">Ver turmas</a></div></div></section>`;
+  return `<section class="lp-final"><div class="container lp-final-inner"><img src="/assets/brand/symbol.svg" alt="" width="72" height="72" aria-hidden="true"><h2>SUA VAGA<br>COMEÇA AQUI.</h2><p>Fale com a Manu e a Duda, do nosso comercial, e escolha a turma e o pacote certos para você.</p><p class="lp-final-iara">Só uma dúvida rápida? <a href="${e(iaraUrl())}" target="_blank" rel="noopener noreferrer">Chame a Iara, nossa assistente 24 horas: ${e(site.iaraPhone)}</a></p><div class="lp-actions">${enrollButton('Marcar atendimento', 'btn-orange')}<a class="btn btn-white" href="#turmas">Ver turmas</a></div></div></section>`;
 }

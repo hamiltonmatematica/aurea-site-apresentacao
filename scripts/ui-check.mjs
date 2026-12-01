@@ -51,7 +51,7 @@ ok('as 28 páginas inicializam a interface sem erros de execução');
  }finally{w.close();}
 }
 {
- const {w,d}=setup('courses');try{for(const [value,count] of [['enem',2],['unimontes',2],['especificos',1],['all',4]]){d.querySelector(`[data-filter="${value}"]`).click();assert.equal([...d.querySelectorAll('[data-course-category]')].filter(el=>!el.hidden).length,count);}ok('catálogo filtra preparações e anuncia o resultado');}finally{w.close();}
+ const {w,d}=setup('courses');try{for(const [value,count] of [['enem',2],['unimontes',2],['especificos',2],['all',5]]){d.querySelector(`[data-filter="${value}"]`).click();assert.equal([...d.querySelectorAll('[data-course-category]')].filter(el=>!el.hidden).length,count);}ok('catálogo filtra preparações e anuncia o resultado');}finally{w.close();}
 }
 {
  const {w,d}=setup('course-enem-med','','#recursos');try{
