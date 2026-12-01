@@ -73,7 +73,7 @@ export function heroSection() {
   </div>
   <nav class="container lp-quick" aria-label="Atalhos da matrícula">
     <a href="#turmas"><span>01</span><strong>Turmas</strong><small>Enem, Unimontes, Mix, Redação e Matemática</small>${icon('chevron')}</a>
-    <a href="#pacotes"><span>02</span><strong>Pacotes e valores</strong><small>Infinity, Select, Smart e Hybrid</small>${icon('chevron')}</a>
+    <a href="#pacotes"><span>02</span><strong>Pacotes e valores</strong><small>Infinity, Select, Smart e Experiência Híbrida</small>${icon('chevron')}</a>
     <a href="#condicoes"><span>03</span><strong>Condições</strong><small>${campaignActive() ? '33% de desconto até 31/12' : 'À vista ou em 6 parcelas'}</small>${icon('chevron')}</a>
   </nav></section>`;
 }
@@ -185,8 +185,8 @@ export function weeklyLiveSection() {
 export function spaceSection() {
   return `<section class="lp-section lp-space" id="espaco"><div class="container lp-space-grid">
     <div class="lp-space-photo"><img src="/assets/images/estudante.webp" alt="Aluna estudando no ambiente do Áurea" width="1400" height="933" loading="lazy"></div>
-    <div>${sectionHead('HYBRID EXPERIENCE', 'ESTUDE TAMBÉM<br><span class="text-orange">NO ÁUREA.</span>', 'A preparação é digital, mas você não precisa estudar sozinho. No pacote Hybrid Experience, você usa o nosso ambiente de estudos e participa das lives e dos cursos de Matemática e Redação presenciais.')}
-    <a class="text-link" href="#pacotes">Ver valores do Hybrid Experience</a></div></div></section>`;
+    <div>${sectionHead('EXPERIÊNCIA HÍBRIDA', 'ESTUDE TAMBÉM<br><span class="text-orange">NO ÁUREA.</span>', 'A preparação é digital, mas você não precisa estudar sozinho. No pacote Experiência Híbrida, você usa o nosso ambiente de estudos e participa das lives e dos cursos de Matemática e Redação presenciais.')}
+    <a class="text-link" href="#pacotes">Ver valores da Experiência Híbrida</a></div></div></section>`;
 }
 
 export function teamCompactSection() {

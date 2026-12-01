@@ -8,7 +8,7 @@ O conteúdo foi reorganizado para uma experiência institucional, de descoberta 
 
 Não foram acrescentados números de aprovados, notas, depoimentos, preços, garantias de aprovação ou resultados de alunos. A indicação de Bárbara e das dez aprovações em Medicina aparece no briefing e foi mantida somente no contexto da mentoria LigaMed.
 
-Os recursos apresentados nas turmas descrevem o ecossistema disponível. Como o briefing não informa a composição exata dos pacotes Smart, Select, Infinity e Hybrid, não foi criada uma tabela de inclusões com marcações presumidas.
+Os recursos apresentados nas turmas descrevem o ecossistema disponível. Como o briefing não informa a composição exata dos pacotes Smart, Select, Infinity e Experiência Híbrida, não foi criada uma tabela de inclusões com marcações presumidas.
 
 O Mix mantém separados o atendimento individual quinzenal e a mentoria mensal citados no documento. As cargas de 6h Enem e 4h Unimontes são apresentadas como referências distribuídas no calendário, ajustadas ao perfil.
 

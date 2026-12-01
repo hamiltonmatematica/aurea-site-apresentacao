@@ -114,7 +114,7 @@ export const plans = [
   { id: 'infinity', name: 'Infinity Digital', count: '20', label: 'soluções pedagógicas', tag: 'RECOMENDADO • TUDO INCLUÍDO', description: 'Inclui todos os serviços disponíveis para a sua preparação Enem ou Unimontes.', key: 'Você não precisa se preocupar com nada: o pacote vem completo, com todas as soluções pedagógicas e a mentoria individual.', kind: 'Digital', theme: 'featured' },
   { id: 'select', name: 'Select Digital', count: '12', label: 'soluções pedagógicas', tag: 'O ESSENCIAL BEM FEITO', description: 'Inclui os serviços práticos e fundamentais na sua preparação Enem ou Unimontes.', key: 'Para quem quer uma rotina completa de estudo e prática, com os serviços fundamentais.', kind: 'Digital', theme: '' },
   { id: 'smart', name: 'Smart Digital', count: '8', label: 'soluções pedagógicas', tag: 'PARA COMEÇAR', description: 'Inclui o pacote básico de preparação Enem ou Unimontes.', key: 'Para quem quer a base da preparação digital com o melhor investimento.', kind: 'Digital', theme: '' },
-  { id: 'hybrid', name: 'Hybrid Experience', count: 'Digital', label: '+ presencial', tag: 'DIGITAL + PRESENCIAL', description: 'Inclui preparação digital e serviços presenciais: ambiente de estudos, lives presenciais e cursos de Matemática e Redação presenciais.', key: 'Para quem quer estudar também no espaço físico do Áurea.', kind: 'Digital + presencial', theme: '' },
+  { id: 'hybrid', name: 'Experiência Híbrida', count: 'Digital', label: '+ presencial', tag: 'DIGITAL + PRESENCIAL', description: 'Inclui preparação digital e serviços presenciais: ambiente de estudos, lives presenciais e cursos de Matemática e Redação presenciais.', key: 'Para quem quer estudar também no espaço físico do Áurea.', kind: 'Digital + presencial', theme: '' },
 ];
 
 // Tabela de investimentos 2027 (PDF oficial). [à vista, valor de cada uma das 6 parcelas]
@@ -152,7 +152,7 @@ export const journey = [
 
 export const faq = [
   ['Preciso esperar as aulas começarem para estudar?', 'Não precisa esperar. Depois da matrícula, a preparação já começa com diagnóstico e planejamento. As aulas do Enem Med começam em 1º de fevereiro de 2027 e as do Unimontes Pró em 1º de março de 2027. O calendário dos demais cursos pode ser consultado com a equipe.'],
-  ['O Áurea é online ou presencial?', 'A preparação combina recursos digitais e opções presenciais. Você encontra videoaulas, aulas ao vivo e acompanhamento online. O pacote Hybrid Experience inclui também ambiente de estudos, lives e cursos presenciais de Matemática e Redação. Consulte com a equipe a disponibilidade, os horários e a unidade das atividades do seu pacote.'],
+  ['O Áurea é online ou presencial?', 'A preparação combina recursos digitais e opções presenciais. Você encontra videoaulas, aulas ao vivo e acompanhamento online. O pacote Experiência Híbrida inclui também ambiente de estudos, lives e cursos presenciais de Matemática e Redação. Consulte com a equipe a disponibilidade, os horários e a unidade das atividades do seu pacote.'],
   ['Qual turma é indicada para mim?', 'Enem Med tem foco no Enem. Unimontes Pró é voltada ao vestibular da Unimontes. O Mix combina as duas preparações. Os cursos de Redação e de Matemática são separados e atendem quem busca aprofundamento em cada disciplina. O Raio-X Áurea oferece uma orientação inicial para ajudar nessa escolha.'],
   ['Posso fazer só Redação ou só Matemática?', 'Sim. Os cursos com Alysson Luiz e Hamilton Vinícius podem ser feitos separadamente ou em um pacote com as duas disciplinas. Matemática acontece às quartas, das 14h às 17h, e Redação às quintas, das 17h às 19h, presencial e online.'],
   ['Como funciona o acompanhamento?', 'As turmas completas preveem relatórios semanais, lives quinzenais de orientação e mentorias mensais. O Mix inclui ainda atendimento individualizado quinzenal pelo LigaMed. A disponibilidade de cada serviço depende da turma e do pacote contratados.'],
@@ -218,7 +218,7 @@ export function getProfile(answers) {
     steps: [priorities[answers.challenge][1], focus, 'Ao se matricular, leve esse ponto de partida à equipe e ajuste o plano a partir do simulado diagnóstico.'],
     blocks: [['Conteúdo', study], ['Questões e prática', practice], ['Revisão dos erros', review]],
     minutes,
-    format: answers.format === 'hybrid' ? 'Vale conhecer o Hybrid Experience e confirmar a disponibilidade presencial com a equipe.' : answers.format === 'digital' ? 'Compare os pacotes Smart, Select e Infinity Digital com a equipe.' : 'Converse com a equipe para escolher entre preparação digital e apoio presencial.',
+    format: answers.format === 'hybrid' ? 'Vale conhecer a Experiência Híbrida e confirmar a disponibilidade presencial com a equipe.' : answers.format === 'digital' ? 'Compare os pacotes Smart, Select e Infinity Digital com a equipe.' : 'Converse com a equipe para escolher entre preparação digital e apoio presencial.',
     note: 'Esta é uma orientação inicial baseada nas suas respostas, sem avaliação de conhecimento ou previsão de aprovação. A divisão de tempo é uma sugestão para começar; o planejamento acadêmico será ajustado com a equipe.',
   };
 }
