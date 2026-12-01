@@ -666,3 +666,9 @@ textarea::placeholder{color:#817b8a}
 @media(max-width:600px){.coupon-balloon{right:16px;bottom:16px}}
 @media(prefers-reduced-motion:reduce){.coupon-balloon{animation:none}}
 @media print{.coupon-balloon{display:none!important}}
+
+/* WhatsApp individual nos cards de Hamilton e Alysson */
+.founder-wa{align-self:flex-start;margin-top:22px;min-height:46px;padding:10px 20px;white-space:nowrap;gap:9px;font-size:.875rem;font-weight:700;border-radius:10px;background:#1faa55;color:#fff;border:0}
+.founder-wa:hover{background:#178d46}
+.founder-wa .icon{width:18px;height:18px}
+@media(max-width:600px){.founder-wa{align-self:stretch;justify-content:center}}
