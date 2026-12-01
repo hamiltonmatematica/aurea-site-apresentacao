@@ -1,9 +1,10 @@
 // Aprovados divulgados no Instagram @aureavestibulares (levantamento de 01/12/2026).
-// Só posts com a moldura APROVADO/APROVADA. [nome, curso, instituição, código do post, data].
+// Posts com a moldura APROVADO/APROVADA, mais a arte da Luísa Jadalla. [nome, curso, instituição, código do post, data].
 // A arte fica em /assets/images/aprovados/<código>.webp
 export const approvedPosts = [
   ['Maria Fernanda', 'Medicina', 'UFVJM', 'DfAiHmLPEUl', '2026-10-27'],
   ['Anna Rodrigues', 'Medicina', 'Funorte', 'DZvFhjTxb0L', '2026-06-18'],
+  ['Luísa Jadalla', 'Medicina', 'UFVJM', 'DN23eDD4gB2', '2025-08-27'],
   ['Pedro Souza', 'Medicina', 'UniAtenas', 'DU85OJGks6S', '2026-02-19'],
   ['Victor Hugo', 'Medicina', 'FIP-MOC', 'DZ-edsnxc0_', '2026-06-24'],
   ['Arthur Tibo', 'Medicina', 'FCMMG', 'DUMPwLikol2', '2026-01-31'],
