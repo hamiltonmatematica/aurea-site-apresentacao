@@ -112,7 +112,7 @@ export const enrollMessage = 'Olá! Gostaria de marcar um atendimento para matr�
 export const mentors = [
   { name: 'Bárbara', initials: 'BA', photo: '/assets/images/mentora-barbara.webp', area: 'Medicina', role: 'Mentora de Medicina', line: 'Quer passar em Medicina? Conversa comigo.', bio: 'Aprovada em 10 cursos de Medicina pelo Brasil. Acadêmica de Medicina pela Unimontes.', theme: 'orange' },
   { name: 'Hamilton Vinícius', initials: 'HV', photo: '/assets/images/mentor-hamilton.webp', area: 'Enem e estratégia', role: 'Mentor de Enem e estratégia', line: 'Seu tempo é o recurso mais valioso. Eu te ajudo a investir onde dá resultado.', bio: 'Prof. Ms., diretor de Tecnologias Educacionais e professor do Curso de Matemática.', theme: 'blue' },
-  { name: 'Alysson Luiz', initials: 'AL', area: 'Redação', role: 'Mentor de Redação', line: 'Redação se aprende escrevendo. E reescrevendo com quem conhece o caminho.', bio: 'Prof. Dr., diretor pedagógico e professor do Curso de Redação.', theme: 'dark' },
+  { name: 'Alysson Luiz', initials: 'AL', photo: '/assets/images/mentor-alysson.webp', area: 'Redação', role: 'Mentor de Redação', line: 'Redação se aprende escrevendo. E reescrevendo com quem conhece o caminho.', bio: 'Prof. Dr., diretor pedagógico e professor do Curso de Redação.', theme: 'dark' },
 ];
 
 // Preencher com fotos (em assets/images/aprovados/) e depoimentos autorizados.
