@@ -285,3 +285,9 @@
 @keyframes marquee{to{transform:translateX(-100%)}}
 @media(max-width:760px){.marquee-track li{width:160px}.marquee-track,.marquee{gap:10px}.marquee-track{padding-right:10px}}
 @media(prefers-reduced-motion:reduce){.marquee-track{animation:none}.marquee-row{width:auto;overflow-x:auto}.marquee-track[aria-hidden]{display:none}}
+
+/* Fotos na equipe */
+.lp-team-photo{flex:none;width:52px;height:52px;border-radius:50%;object-fit:cover}
+.founder-photo{position:relative;z-index:1;display:block;width:132px;height:132px;border-radius:50%;object-fit:cover;border:4px solid #ffffffb3}
+@media(max-width:760px){.founder-photo{width:110px;height:110px}}
+.mentor-photo{object-fit:cover;padding:0}

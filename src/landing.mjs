@@ -189,7 +189,7 @@ export function spaceSection() {
 
 export function teamCompactSection() {
   return `<section class="lp-section lp-team" id="equipe"><div class="container">${sectionHead('CONHEÇA A NOSSA EQUIPE', 'GENTE QUE<br><span class="text-blue">CAMINHA COM VOCÊ.</span>')}
-    <div class="lp-team-grid">${team.map(p => `<article class="${p.assistant ? 'is-assistant' : ''}"><span class="lp-team-initials" aria-hidden="true">${p.assistant ? icon('spark') : p.initials}</span><div><h3>${e(p.name)}</h3><p>${e(p.role)}${p.discipline ? `<br><small>${e(p.discipline)}</small>` : ''}</p>${p.assistant ? `<a class="lp-iara-link" href="${e(iaraUrl())}" target="_blank" rel="noopener noreferrer">${icon('whatsapp')} Tirar dúvida: ${e(site.iaraPhone)}</a>` : ''}</div></article>`).join('')}</div></div></section>`;
+    <div class="lp-team-grid">${team.map(p => `<article class="${p.assistant ? 'is-assistant' : ''}">${p.photo ? `<img class="lp-team-photo" src="${e(p.photo)}" alt="Foto de ${e(p.name)}" width="640" height="640" loading="lazy">` : `<span class="lp-team-initials" aria-hidden="true">${p.assistant ? icon('spark') : p.initials}</span>`}<div><h3>${e(p.name)}</h3><p>${e(p.role)}${p.discipline ? `<br><small>${e(p.discipline)}</small>` : ''}</p>${p.assistant ? `<a class="lp-iara-link" href="${e(iaraUrl())}" target="_blank" rel="noopener noreferrer">${icon('whatsapp')} Tirar dúvida: ${e(site.iaraPhone)}</a>` : ''}</div></article>`).join('')}</div></div></section>`;
 }
 
 export function finalCtaSection() {

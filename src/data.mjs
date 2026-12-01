@@ -161,8 +161,8 @@ export const faq = [
 ];
 
 export const team = [
-  { name: 'Prof. Dr. Alysson Luiz', initials: 'AL', role: 'Direção pedagógica, de ensino e preparação', discipline: 'Professor de Redação', theme: 'blue' },
-  { name: 'Prof. Ms. Hamilton Vinícius', initials: 'HV', role: 'Direção de Tecnologias Educacionais e Soluções', discipline: 'Professor de Matemática', theme: 'orange' },
+  { name: 'Prof. Dr. Alysson Luiz', initials: 'AL', photo: '/assets/images/mentor-alysson.webp', role: 'Direção pedagógica, de ensino e preparação', discipline: 'Professor de Redação', theme: 'blue' },
+  { name: 'Prof. Ms. Hamilton Vinícius', initials: 'HV', photo: '/assets/images/mentor-hamilton.webp', role: 'Direção de Tecnologias Educacionais e Soluções', discipline: 'Professor de Matemática', theme: 'orange' },
   { name: 'Emanuele Takaki', initials: 'ET', role: 'Coordenação Comercial' },
   { name: 'Maria Eduarda Braga', initials: 'MB', role: 'Coordenação Pedagógica' },
   { name: 'Ingrid', initials: 'IN', role: 'Coordenação de Materiais e Produtos' },
