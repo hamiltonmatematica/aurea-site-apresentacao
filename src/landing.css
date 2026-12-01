@@ -164,7 +164,8 @@
 .lp-mentor.theme-orange{background:var(--orange);color:var(--ink)}
 .lp-mentor.theme-dark{background:var(--ink)}
 .lp-mentor-top{display:flex;justify-content:space-between;align-items:center}
-.lp-mentor-initials{display:grid;place-items:center;width:64px;height:64px;border-radius:50%;background:#ffffff26;font-family:var(--display);font-size:1.5rem}
+.lp-mentor-photo{width:96px;height:96px;border-radius:50%;object-fit:cover;border:3px solid #ffffff80}
+.lp-mentor-initials{display:grid;place-items:center;width:96px;height:96px;border-radius:50%;background:#ffffff26;font-family:var(--display);font-size:1.5rem}
 .lp-mentor-area{padding:6px 12px;border-radius:999px;border:1px solid currentColor;font-size:.75rem;font-weight:600;text-transform:uppercase;letter-spacing:.06em}
 .lp-mentor blockquote{margin:28px 0 0;font-size:1.25rem;font-weight:600;line-height:1.4;flex:1}
 .lp-mentor h3{margin-top:24px;font-size:1.125rem}

@@ -165,7 +165,7 @@ export function conditionsSection() {
 
 export function mentorsSection() {
   return `<section class="lp-section lp-mentors" id="mentorias"><div class="container">${sectionHead('MENTORIA INDIVIDUAL • EXCLUSIVA DO INFINITY', 'SEU MENTOR<br><span class="text-blue">CONHECE OS CAMINHOS.</span>', 'Três mentorias exclusivas, cada uma com a especialidade do seu mentor. Mentoria no Áurea é sempre individual.')}
-    <div class="lp-mentor-grid">${mentors.map(m => `<article class="lp-mentor theme-${m.theme}"><div class="lp-mentor-top"><span class="lp-mentor-initials" aria-hidden="true">${m.initials}</span><span class="lp-mentor-area">${e(m.area)}</span></div><blockquote>“${e(m.line)}”</blockquote><h3>${e(m.name)}</h3><p>${e(m.role)}. ${e(m.bio)}</p></article>`).join('')}</div></div></section>`;
+    <div class="lp-mentor-grid">${mentors.map(m => `<article class="lp-mentor theme-${m.theme}"><div class="lp-mentor-top">${m.photo ? `<img class="lp-mentor-photo" src="${e(m.photo)}" alt="Foto de ${e(m.name)}, ${e(m.role.toLowerCase())}" width="640" height="640" loading="lazy">` : `<span class="lp-mentor-initials" aria-hidden="true">${m.initials}</span>`}<span class="lp-mentor-area">${e(m.area)}</span></div><blockquote>“${e(m.line)}”</blockquote><h3>${e(m.name)}</h3><p>${e(m.role)}. ${e(m.bio)}</p></article>`).join('')}</div></div></section>`;
 }
 
 export function weeklyLiveSection() {
