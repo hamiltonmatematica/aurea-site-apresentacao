@@ -10,6 +10,9 @@ export const site = {
   // Iara: assistente 24 horas para dúvidas sobre o Áurea.
   iaraWhatsapp: '553884366953', iaraPhone: '(38) 8436-6953',
   studentPortal: '',
+  // Raio-X Áurea: sistema dos alunos matriculados (pré-teste + agenda de 30 dias), em endereço próprio.
+  // Preencher quando estiver no ar, ex.: 'https://raiox.aureavestibulares.com.br'. Vazio = botão leva ao WhatsApp.
+  raioX: '',
   // Checkout de matrícula. Cada turma + pacote vira /aurea/<turma>-<pacote>-2027.
   // A campanha é o cupom site.campaign.coupon, cadastrado no checkout com o mesmo % e a mesma data.
   checkout: 'https://checkoutaurea.vercel.app/aurea',
@@ -155,12 +158,12 @@ export const journey = [
 ];
 
 export const faq = [
-  ['Preciso esperar as aulas começarem para estudar?', 'Não precisa esperar. Depois da matrícula, a preparação já começa com diagnóstico e planejamento. As aulas do Enem Med começam em 1º de fevereiro de 2027, as do Unimontes Pró em 1º de março, o curso de Matemática em 17 de fevereiro e o de Redação em 18 de fevereiro de 2027.'],
+  ['Preciso esperar as aulas começarem para estudar?', 'Não precisa esperar. Depois da matrícula, a preparação já começa com o Raio-X Áurea: diagnóstico das suas bases e uma agenda de 30 dias para nivelar antes das aulas. As aulas do Enem Med começam em 1º de fevereiro de 2027, as do Unimontes Pró em 1º de março, o curso de Matemática em 17 de fevereiro e o de Redação em 18 de fevereiro de 2027.'],
   ['O Áurea é online ou presencial?', 'A preparação combina recursos digitais e opções presenciais. Você encontra videoaulas, aulas ao vivo e acompanhamento online. O pacote Experiência Híbrida inclui também ambiente de estudos, lives e cursos presenciais de Matemática e Redação. Consulte com a equipe a disponibilidade, os horários e a unidade das atividades do seu pacote.'],
-  ['Qual turma é indicada para mim?', 'Enem Med tem foco no Enem. Unimontes Pró é voltada ao vestibular da Unimontes. O Mix combina as duas preparações. Os cursos de Redação e de Matemática são separados e atendem quem busca aprofundamento em cada disciplina. O Raio-X Áurea oferece uma orientação inicial para ajudar nessa escolha.'],
+  ['Qual turma é indicada para mim?', 'Enem Med tem foco no Enem. Unimontes Pró é voltada ao vestibular da Unimontes. O Mix combina as duas preparações. Os cursos de Redação e de Matemática são separados e atendem quem busca aprofundamento em cada disciplina. O teste Turma ideal, gratuito e sem cadastro, oferece uma orientação inicial para ajudar nessa escolha.'],
   ['Posso fazer só Redação ou só Matemática?', 'Sim. Os cursos com Alysson Luiz e Hamilton Vinícius podem ser feitos separadamente ou em um pacote com as duas disciplinas. São turmas extensivas: Matemática começa em 17 de fevereiro, às quartas, das 14h às 17h, e Redação em 18 de fevereiro, às quintas, das 17h às 19h. Cada curso tem uma turma presencial e uma turma online; a presencial tem valor maior.'],
   ['Como funciona o acompanhamento?', 'As turmas completas preveem relatórios semanais, lives quinzenais de orientação e mentorias mensais. O Mix inclui ainda atendimento individualizado quinzenal pelo LigaMed. A disponibilidade de cada serviço depende da turma e do pacote contratados.'],
-  ['O teste de perfil é o simulado diagnóstico?', 'São etapas diferentes. O Raio-X Áurea é uma orientação inicial baseada nas suas respostas sobre objetivo e rotina. Ele sugere uma turma e primeiros passos. O simulado diagnóstico faz parte da preparação após a matrícula e permite uma análise acadêmica mais completa com a equipe.'],
+  ['O teste Turma ideal é o Raio-X Áurea?', 'São etapas diferentes. O teste Turma ideal é uma orientação inicial, sem cadastro, baseada nas suas respostas sobre objetivo e rotina: ele sugere uma turma e primeiros passos. O Raio-X Áurea começa depois da matrícula, com login: um pré-teste de teoria e conteúdos de base mostra o que você precisa nivelar, e uma agenda individual de 30 dias organiza esse nivelamento antes das aulas, com acompanhamento da equipe.'],
   ['Onde vejo os valores e faço minha matrícula?', 'A tabela de investimentos 2027 está na página de pacotes, com valores à vista e em 6 parcelas para cada turma. Para matricular, marque um atendimento pelo WhatsApp com a equipe comercial.'],
 ];
 
