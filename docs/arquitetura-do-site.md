@@ -7,7 +7,7 @@ A página inicial apresenta os caminhos do site. O conteúdo completo fica em p�
 | Início | `/` |
 | Turmas e cursos | `/turmas/`, quatro páginas de turmas e `/guia-de-turmas/` |
 | O Áurea | `/sobre/`, `/quem-somos/`, `/equipe/` |
-| Preparação | `/metodologia/`, `/mentorias/`, `/preparacao-hibrida/`, `/raio-x/`, `/calendario/`, `/pacotes/` |
+| Preparação | `/metodologia/`, `/mentorias/`, `/preparacao-hibrida/`, `/turma-ideal/`, `/raio-x/`, `/calendario/`, `/pacotes/` |
 | Materiais | `/materiais/`, seis páginas de guias e `/fala-aurea/` |
 | Atendimento | `/duvidas/`, `/contato/`, `/privacidade/` |
 | Erro | `/404.html` |

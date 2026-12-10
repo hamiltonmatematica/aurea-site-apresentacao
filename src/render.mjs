@@ -5,7 +5,7 @@ import { header, footer, dialogs } from './navigation.mjs';
 import { homePage } from './pages/home.mjs';
 import { coursesPage, coursePage, guidePage } from './pages/courses.mjs';
 import { aboutPage, identityPage, teamPage } from './pages/institutional.mjs';
-import { methodologyPage, mentoringPage, hybridPage, plansPage, calendarPage, diagnosisPage, questionsPage } from './pages/preparation.mjs';
+import { methodologyPage, mentoringPage, hybridPage, plansPage, calendarPage, diagnosisPage, raioXPage, questionsPage } from './pages/preparation.mjs';
 import { libraryPage, articlePage, podcastPage } from './pages/materials.mjs';
 import { contactPage, privacyPage, notFoundPage } from './pages/support.mjs';
 
@@ -26,13 +26,14 @@ export const pages = [
   page('/preparacao-hibrida/', 'hybrid', 'Digital e presencial', 'preparation', 'Explore as possibilidades de preparação digital e a Experiência Híbrida, com apoio e atividades presenciais.', hybridPage),
   page('/pacotes/', 'plans', 'Pacotes e valores 2027', 'preparation', 'Tabela de investimentos 2027: Infinity, Select, Smart e Experiência Híbrida para cada turma, à vista ou em 6 parcelas.', plansPage),
   page('/calendario/', 'calendar', 'Calendário 2027', 'preparation', 'Confira os inícios das aulas de Enem Med e Unimontes Pró e conheça o ritmo da preparação Áurea em 2027.', calendarPage),
-  page('/raio-x/', 'diagnosis', 'Raio-X Áurea', 'preparation', 'Conheça seu perfil inicial em seis perguntas. Receba uma indicação de preparação e sugestões de primeiros passos, sem cadastro.', diagnosisPage),
+  page('/turma-ideal/', 'diagnosis', 'Descubra sua turma ideal', 'preparation', 'Seis perguntas sobre objetivo e rotina para descobrir a turma ideal para você e os primeiros passos, sem cadastro.', diagnosisPage),
+  page('/raio-x/', 'raiox', 'Raio-X Áurea', 'preparation', 'Matriculou? Comece a se preparar agora: pré-teste de teoria e conteúdos de base, o seu Raio-X e uma agenda individual de 30 dias para nivelar antes das aulas.', raioXPage),
   page('/materiais/', 'materials', 'Biblioteca de materiais e guias', 'materials', 'Explore guias abertos e modelos para baixar: planejamento, simulados, Redação, Matemática, revisão e estratégia para duas provas.', libraryPage),
   ...materials.map(m => page(materialPath(m), `material-${m.id}`, m.shortTitle, 'materials', m.description, () => articlePage(m), `${m.title} | Biblioteca Áurea`)),
   page('/fala-aurea/', 'podcast', 'Fala Áurea', 'materials', 'Geopolítica, atualidades e repertório de Redação no podcast semanal previsto nas preparações do Áurea.', podcastPage),
   page('/duvidas/', 'questions', 'Perguntas frequentes', 'support', 'Encontre respostas sobre turmas, preparação online ou presencial, acompanhamento, diagnóstico e matrículas do Áurea.', questionsPage),
   page('/contato/', 'contact', 'Fale com o Áurea', 'support', 'Converse com a equipe pelo WhatsApp (38) 3213-3244 sobre turmas, pacotes, valores e condições de matrícula para 2027.', contactPage),
-  page('/privacidade/', 'privacy', 'Privacidade', 'support', 'Entenda como funcionam a busca, o teste de perfil e o contato com a equipe neste site.', privacyPage),
+  page('/privacidade/', 'privacy', 'Privacidade', 'support', 'Entenda como funcionam a busca, o teste Turma ideal, o Raio-X e o contato com a equipe neste site.', privacyPage),
   page('/404.html', '404', 'Página não encontrada', 'support', 'Retome seu caminho e conheça as turmas do Áurea.', notFoundPage),
 ];
 

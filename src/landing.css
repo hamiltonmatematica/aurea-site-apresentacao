@@ -88,6 +88,8 @@
 .lp-steps h3{font-size:1.125rem}
 .lp-steps p{margin-top:8px;color:#c9c5d1;font-size:.9375rem}
 .lp-steps .text-link{margin-top:16px;color:#fff}
+.lp-raiox-cta{display:flex;flex-wrap:wrap;align-items:center;gap:14px 24px;margin-top:32px}
+.lp-raiox-cta .text-link{color:#fff}
 
 /* Cards com shader */
 .shader-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:22px}

@@ -32,7 +32,7 @@ function setup(key,query='',hash=''){
  return {dom,w,d:w.document,errors};
 }
 for(const page of pages){const {w,errors}=setup(page.key);assert.equal(errors.length,0,`${page.path}: ${errors}`);w.close();}
-ok('as 28 páginas inicializam a interface sem erros de execução');
+ok('todas as páginas inicializam a interface sem erros de execução');
 {
  const {w,d}=setup('home');
  try{
@@ -89,10 +89,10 @@ ok('as 28 páginas inicializam a interface sem erros de execução');
    d.querySelector('#quiz-form').dispatchEvent(new w.Event('submit',{bubbles:true,cancelable:true}));
   }
   assert.equal(d.querySelector('.result-course h3').textContent,'Mix Enem + Unimontes');assert.match(d.querySelector('.result-routine').textContent,/45 minutos/);
-  d.querySelector('[data-download-report]').click();assert.equal(w.lastDownload.name,'meu-raio-x-aurea.txt');
+  d.querySelector('[data-download-report]').click();assert.equal(w.lastDownload.name,'minha-turma-ideal-aurea.txt');
   d.querySelector('[data-print-report]').click();assert.match(w.lastPrint,/Mix Enem \+ Unimontes/);assert.equal(d.querySelector('#print-report'),null);
   d.querySelector('[data-close-quiz]').click();assert.equal(d.querySelector('#quiz-content').children.length,0);
-  ok('Raio-X completo mantém respostas ao voltar, gera relatório e apaga respostas ao fechar');
+  ok('Teste Turma ideal completo mantém respostas ao voltar, gera relatório e apaga respostas ao fechar');
  }finally{w.close();}
 }
 {

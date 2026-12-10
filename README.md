@@ -23,7 +23,8 @@ Acesse `http://localhost:4173`. As alterações em `src/` e `assets/` são recom
 - Áreas institucionais separadas para Sobre nós, Quem somos e Equipe.
 - Páginas de metodologia, mentorias, preparação digital e presencial, pacotes, calendário, Fala Áurea e perguntas frequentes.
 - Biblioteca com busca e filtros, seis guias originais e seis modelos de apoio para baixar. Calendário dos inícios de aulas em formato ICS.
-- Raio-X Áurea com seis perguntas, orientação de turma, sugestão inicial de estudos e relatório para baixar ou imprimir.
+- Teste Turma ideal (`/turma-ideal/`) com seis perguntas, orientação de turma, sugestão inicial de estudos e relatório para baixar ou imprimir.
+- Página do Raio-X Áurea (`/raio-x/`) para alunos matriculados: apresenta o nivelamento de 30 dias e leva ao sistema do Raio-X (endereço em `site.raioX`, em `src/data.mjs`; vazio = botão de WhatsApp).
 - Página de contato que prepara uma mensagem de acordo com turma e pacote, para envio pelo visitante no WhatsApp oficial **(38) 3213-3244**.
 - Privacidade e erro 404 real.
 - Fontes locais otimizadas em WOFF2, foto local em WebP, metadados por página, navegação por teclado e regras de responsividade.
@@ -32,7 +33,7 @@ Acesse `http://localhost:4173`. As alterações em `src/` e `assets/` são recom
 
 | Arquivo | Conteúdo |
 | --- | --- |
-| `src/data.mjs` | Turmas, recursos, pacotes, equipe, perguntas, regras do Raio-X, contato e campanha |
+| `src/data.mjs` | Turmas, recursos, pacotes, equipe, perguntas, regras do teste Turma ideal, endereço do Raio-X, contato e campanha |
 | `src/render.mjs` | Registro das 28 páginas, metadados e composição global |
 | `src/navigation.mjs` | Menus, navegação de áreas, rodapé e busca |
 | `src/pages/` | Conteúdo e composição de cada área do portal |

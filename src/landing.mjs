@@ -114,14 +114,15 @@ export function inclusionsSection() {
 
 export function raioXSection() {
   const steps = [
-    ['01', 'Teste de perfil', 'Em 5 minutos, entenda seu perfil de estudo e receba um relatório.', '<button class="text-link" data-open-quiz>Fazer agora</button>'],
-    ['02', 'Simulado diagnóstico', 'Descubra onde você está em cada disciplina, logo após a matrícula.', ''],
-    ['03', 'Relatório de Estudos e Perfil Preparatório', 'Seus pontos fortes, suas prioridades e como investir o seu tempo.', ''],
-    ['04', 'Preparação imediata', 'Comece a estudar na plataforma antes mesmo das aulas começarem.', ''],
+    ['01', 'Turma ideal', 'Em 5 minutos, descubra a turma ideal para você e receba um relatório.', '<button class="text-link" data-open-quiz>Fazer agora</button>'],
+    ['02', 'Pré-teste diagnóstico', 'Logo após a matrícula, veja o que você já domina em teoria e conteúdos de base.', ''],
+    ['03', 'Seu Raio-X', 'O que nivelar, o que revisar e o que já está firme, com o peso de cada base no seu ano.', ''],
+    ['04', '30 dias de preparação', 'Uma agenda individual com aulas, questões e revisões, antes mesmo das aulas começarem.', ''],
   ];
   return `<section class="lp-section lp-raiox" id="raio-x"><div class="container">
-    <div class="lp-raiox-top">${sectionHead('AO MATRICULAR, COMECE LOGO!', 'RAIO X<br><span class="text-orange">ÁUREA.</span>', 'Não deixe para fevereiro. Dedique alguns minutos do seu dia para construir as bases do seu sonho: o seu diagnóstico de preparação fica pronto antes das aulas começarem.')}</div>
-    <ol class="lp-steps">${steps.map(([n, t, d, a]) => `<li><span class="lp-step-n">${n}</span><h3>${e(t)}</h3><p>${e(d)}</p>${a}</li>`).join('')}</ol></div></section>`;
+    <div class="lp-raiox-top">${sectionHead('AO MATRICULAR, COMECE A SE PREPARAR AGORA', 'RAIO X<br><span class="text-orange">ÁUREA.</span>', 'Não deixe para fevereiro. Dedique alguns minutos do seu dia para construir as bases do seu sonho: o seu diagnóstico de preparação fica pronto antes das aulas começarem.')}</div>
+    <ol class="lp-steps">${steps.map(([n, t, d, a]) => `<li><span class="lp-step-n">${n}</span><h3>${e(t)}</h3><p>${e(d)}</p>${a}</li>`).join('')}</ol>
+    <div class="lp-raiox-cta"><a class="btn btn-orange" href="/raio-x/">Conhecer o Raio-X</a>${site.raioX ? `<a class="text-link" href="${e(site.raioX)}">Já sou aluno: entrar no Raio-X</a>` : ''}</div></div></section>`;
 }
 
 export function shaderCourseCard(course) {
