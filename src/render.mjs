@@ -15,7 +15,7 @@ const page = (path, key, label, area, description, render, title = `${label} | �
 
 export const pages = [
   page('/', 'home', 'Início', 'home', 'Um ecossistema de preparação para Enem e Unimontes. Explore turmas, equipe, metodologia, calendário e materiais de estudo do Áurea.', homePage, 'Áurea Pré-Vestibular | Seu caminho para Enem e Unimontes 2027'),
-  page('/turmas/', 'courses', 'Turmas e cursos 2027', 'courses', 'Encontre a preparação para o seu objetivo. Conheça Enem Med, Unimontes Pró, Mix e os cursos de Redação e Matemática.', coursesPage),
+  page('/turmas/', 'courses', 'Turmas e cursos 2027', 'courses', 'Encontre a preparação para o seu objetivo. Conheça Enem Med, Unimontes Pró, Mix, UFVJM Pró e os cursos de Redação e Matemática.', coursesPage),
   ...courses.map(c => page(`/turmas/${c.id}/`, `course-${c.id}`, c.name, 'courses', c.description, () => coursePage(c), `${c.name} 2027 | Áurea Pré-Vestibular`)),
   page('/guia-de-turmas/', 'guide', 'Guia comparativo de turmas', 'courses', 'Compare o foco, o calendário, os simulados e o acompanhamento das preparações Áurea 2027.', guidePage),
   page('/sobre/', 'about', 'Sobre nós', 'institutional', 'Conheça o Áurea por inteiro: a proposta de preparação, nossa essência e a equipe que constrói a trajetória com você.', aboutPage),

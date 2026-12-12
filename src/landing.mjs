@@ -31,6 +31,15 @@ export const courseCopy = {
     platform: 'Plataforma Mix Enem + Unimontes',
     services: ['Simulado diagnóstico', 'Relatório de Estudos e Perfil Preparatório', 'Videoaulas', 'Aulas online quinzenais (também presenciais)', 'Cursos de Redação e Matemática semanal (online ou presenciais)', '12 simulados completos e 12 simulados compactos', 'Capítulos de conteúdo teórico em todas as disciplinas', 'Fichas-resumo ao final de cada conteúdo', 'Fala Áurea: Geopolítica e Repertório de Redação (podcast semanal)', 'Relatórios semanais de desempenho', 'Sistema de Preparação Diária em Plataforma (6 horas por dia Enem e 4 horas Unimontes)', 'Correção de Redação com professor: 1x por semana', 'Correção de Redação com IA: 2x por semana', 'Lives quinzenais de orientação de estudos e acompanhamento de turmas', 'Mentora LigaMed: mentorias mensais de planejamento de estudos, método e desempenho em simulados', 'Banco com 200 mil questões e gerador de testes', 'Revisa Enem 30 dias e Revisa Unimontes 30 dias'],
   },
+  'ufvjm-pro': {
+    kicker: 'TURMA 2027', words: 'UFVJM PRÓ',
+    tagline: 'Matrícula feita, preparação imediata!',
+    sub: 'Juntos até os últimos dias de preparação.',
+    lead: 'Um ecossistema construído para você chegar na UFVJM 2027 com uma preparação focada nas suas dificuldades e com acompanhamento do seu desempenho quinzenalmente. Aqui você se prepara e sabe em que precisa melhorar e como investir o seu tempo de preparação.',
+    facts: [['Início da preparação', 'Imediato'], ['Pacotes', 'Infinity e Smart Digital']],
+    platform: 'Plataforma UFVJM Pró',
+    services: ['Simulado diagnóstico', 'Relatório de Estudos e Perfil Preparatório', 'Videoaulas', '3 simulados completos', 'Capítulos de conteúdo teórico em todas as disciplinas', 'Fichas-resumo ao final de cada conteúdo', 'Fala Áurea: Geopolítica e Repertório de Redação (podcast semanal)', 'Relatórios semanais de desempenho', 'Correção de Redação com IA: 2x por semana (modelo Enem)', 'Mentora MED: mentorias mensais de planejamento de estudos e acompanhamento metodológico e de desempenho de simulados', 'Banco com 200 mil questões e gerador de testes'],
+  },
   redacao: {
     kicker: 'CURSO DE REDAÇÃO', words: 'REDAÇÃO',
     tagline: 'Com o professor Alysson Luiz.',
@@ -60,11 +69,11 @@ const fromPrice = id => Object.values(pricing[id]).map(([cash]) => cash).sort((a
 const sectionHead = (eyebrow, title, text = '') => `<div class="lp-head"><span class="eyebrow">${e(eyebrow)}</span><h2>${title}</h2>${text ? `<p>${text}</p>` : ''}</div>`;
 
 export function heroSection() {
-  const words = ['ENEM MED.', 'UNIMONTES PRÓ.', 'ENEM + UNIMONTES.', 'MEDICINA.', 'REDAÇÃO.', 'MATEMÁTICA.'];
+  const words = ['ENEM MED.', 'UNIMONTES PRÓ.', 'ENEM + UNIMONTES.', 'UFVJM PRÓ.', 'MEDICINA.', 'REDAÇÃO.', 'MATEMÁTICA.'];
   const longest = words.reduce((a, b) => (b.length > a.length ? b : a));
   return `<section class="lp-hero"><div class="container lp-hero-grid">
     <div class="lp-hero-copy"><span class="eyebrow">ÁUREA PRÉ-VESTIBULAR • 2027</span>
-      <h1><span class="sr-only">Um ecossistema de preparação para Enem Med, Unimontes Pró, Enem + Unimontes, Medicina, Redação e Matemática.</span><span aria-hidden="true">UM ECOSSISTEMA<br>DE PREPARAÇÃO PARA</span><span class="rotator" data-rotator aria-hidden="true"><span class="rotator-sizer">${longest}</span>${words.map((w, i) => `<span class="rotator-word${i ? '' : ' is-active'}">${w}</span>`).join('')}</span></h1>
+      <h1><span class="sr-only">Um ecossistema de preparação para Enem Med, Unimontes Pró, Enem + Unimontes, UFVJM Pró, Medicina, Redação e Matemática.</span><span aria-hidden="true">UM ECOSSISTEMA<br>DE PREPARAÇÃO PARA</span><span class="rotator" data-rotator aria-hidden="true"><span class="rotator-sizer">${longest}</span>${words.map((w, i) => `<span class="rotator-word${i ? '' : ' is-active'}">${w}</span>`).join('')}</span></h1>
       <p class="lp-hero-lead">Com tudo que você precisa para ser o próximo aprovado.</p>
       <div class="lp-actions"><a class="btn btn-white" href="#turmas">Escolher minha turma</a>${enrollButton('Marcar atendimento', 'btn-orange')}</div>
     </div>
@@ -146,7 +155,7 @@ export function priceTable(course, { heading = true } = {}) {
     const [cash, part] = pricing[course.id][p.id];
     const featured = p.id === 'infinity';
     return `<article class="price-row${featured ? ' is-featured' : ''}"${featured ? ` data-shader="infinity"` : ''}>${featured ? '<canvas class="shader-canvas" aria-hidden="true"></canvas>' : ''}
-      <div class="price-name">${featured ? '<span class="price-badge">Recomendado</span>' : ''}<h4>${isSpecific ? (p.id === 'hybrid' ? 'Turma presencial' : 'Turma online') : `Pacote ${e(p.name)}`}</h4><p>${e(isSpecific ? (p.id === 'hybrid' ? 'Aulas presenciais no Áurea, com todas as soluções do curso digital.' : 'Aulas ao vivo online, com videoaulas e todas as soluções do curso.') : p.key)}</p>${isSpecific && course.startISO ? `<span class="price-count">Turma extensiva • início ${course.startISO.slice(8, 10)}/${course.startISO.slice(5, 7)}</span>` : ''}${!isSpecific && p.id !== 'hybrid' ? `<span class="price-count">${p.count} ${e(p.label)}</span>` : ''}</div>
+      <div class="price-name">${featured ? '<span class="price-badge">Recomendado</span>' : ''}<h4>${isSpecific ? (p.id === 'hybrid' ? 'Turma presencial' : 'Turma online') : `Pacote ${e(p.name)}`}</h4><p>${e(isSpecific ? (p.id === 'hybrid' ? 'Aulas presenciais no Áurea, com todas as soluções do curso digital.' : 'Aulas ao vivo online, com videoaulas e todas as soluções do curso.') : course.planNotes?.[p.id] || p.key)}</p>${isSpecific && course.startISO ? `<span class="price-count">Turma extensiva • início ${course.startISO.slice(8, 10)}/${course.startISO.slice(5, 7)}</span>` : ''}${!isSpecific && p.id !== 'hybrid' && !course.planNotes ? `<span class="price-count">${p.count} ${e(p.label)}</span>` : ''}</div>
       <div class="price-cash"><small>À vista</small><strong>R$ ${cash}</strong></div>
       <div class="price-part"><small>ou parcelado</small><strong>${installments}x R$ ${part}</strong></div>
       <div class="price-actions">${checkoutUrl(course.id, p.id) ? `<a class="btn ${featured ? 'btn-white' : 'btn-primary'}" href="${e(checkoutUrl(course.id, p.id))}">Matricular agora</a>` : ''}<a class="price-wa" href="${e(enrollUrl(course, p))}" ${external}>${icon('whatsapp')}<span>Tirar dúvidas no WhatsApp</span></a></div></article>`;

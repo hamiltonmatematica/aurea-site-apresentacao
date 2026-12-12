@@ -5,7 +5,7 @@ import { getProfile, questions, campaignActive, contactUrl } from '../src/data.m
 const base = { goal: 'enem', stage: 'starting', hours: '2', challenge: 'planning', format: 'digital', focus: 'all' };
 
 test('cada objetivo indica uma preparação compatível', () => {
-  for (const [goal, expected] of [['enem', 'enem-med'], ['unimontes', 'unimontes-pro'], ['mix', 'mix-enem-unimontes'], ['specific', 'redacao']]) {
+  for (const [goal, expected] of [['enem', 'enem-med'], ['unimontes', 'unimontes-pro'], ['mix', 'mix-enem-unimontes'], ['ufvjm', 'ufvjm-pro'], ['specific', 'redacao']]) {
     assert.equal(getProfile({ ...base, goal }).course.id, expected);
   }
   assert.equal(getProfile({ ...base, goal: 'specific', focus: 'math' }).course.id, 'matematica');
@@ -30,7 +30,7 @@ test('todas as combinações mantêm um bloco diário possível, sem nota ou pre
     for (const [value] of q.options) visit(index + 1, { ...answers, [q.id]: value });
   }
   visit(0, {});
-  assert.equal(checked, 2304);
+  assert.equal(checked, 2880); // 5 objetivos (com UFVJM) × 3 × 4 × 4 × 3 × 4
 });
 
 test('dados incompletos ou manipulados não geram relatório', () => {
