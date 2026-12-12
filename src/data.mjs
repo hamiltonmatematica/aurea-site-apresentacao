@@ -80,6 +80,27 @@ export const courses = [
     ],
   },
   {
+    id: 'ufvjm-pro', name: 'UFVJM Pró', short: 'UFVJM PRÓ', theme: 'blue', category: ['ufvjm'],
+    eyebrow: 'FOCO NA SUA VAGA NA UFVJM', title: ['UFVJM', 'PRÓ.'],
+    intro: 'Saiba em que precisa melhorar e como investir o seu tempo de preparação.',
+    description: 'Um ecossistema construído para você chegar na UFVJM 2027 com uma preparação focada nas suas dificuldades e com acompanhamento do seu desempenho quinzenalmente.',
+    cardDescription: 'Sua preparação para a UFVJM 2027, focada nas suas dificuldades e com acompanhamento do seu desempenho.',
+    audience: 'Para quem tem a UFVJM como objetivo e quer saber em que precisa melhorar e como investir o tempo de preparação.',
+    start: 'Preparação imediata após a matrícula', startShort: 'INÍCIO IMEDIATO',
+    workload: 'Rotina de estudos organizada a partir do simulado diagnóstico e do Relatório de Estudos.',
+    mentorship: 'Mentora MED: mentorias mensais de planejamento de estudos e acompanhamento metodológico e de desempenho de simulados.',
+    complete: '3', compact: 'Não previsto', correction: 'Modelo Enem, com IA', revision: 'Conforme o planejamento da turma',
+    // Texto próprio dos pacotes desta turma (o texto geral fala em 20 e 8 soluções, que valem para Enem e Unimontes).
+    planNotes: { infinity: 'Inclui todos os serviços disponíveis para a sua preparação UFVJM.', smart: 'Inclui o pacote básico de preparação UFVJM.' },
+    highlights: [['3', 'simulados completos'], ['200 mil', 'questões no banco'], ['2x', 'correção de redação com IA por semana'], ['Mensal', 'mentoria Mentora MED']],
+    features: [
+      { title: 'Um começo com direção', icon: 'compass', items: ['Simulado diagnóstico', 'Relatório de Estudos e Perfil Preparatório', 'Preparação imediata após a matrícula'] },
+      { title: 'Conteúdo que vira prática', icon: 'book', items: ['Videoaulas', 'Capítulos de conteúdo teórico em todas as disciplinas', 'Fichas-resumo ao final de cada conteúdo', 'Banco com 200 mil questões e gerador de testes'] },
+      { title: 'Treino no modelo da prova', icon: 'target', items: ['3 simulados completos', '2 correções de redação por semana com IA, no modelo Enem'] },
+      { title: 'Acompanhamento de verdade', icon: 'people', items: ['Relatórios semanais de desempenho', 'Mentora MED: mentorias mensais de planejamento de estudos e acompanhamento metodológico e de desempenho de simulados', 'Fala Áurea: podcast semanal de Geopolítica e repertório de Redação'] },
+    ],
+  },
+  {
     id: 'redacao', name: 'Redação', short: 'REDAÇÃO', theme: 'light', category: ['especificos'],
     eyebrow: 'CURSO EXTENSIVO DE REDAÇÃO', title: ['REDAÇÃO.'],
     intro: 'Escreva, receba a correção e reescreva com quem conhece o caminho.',
@@ -130,6 +151,7 @@ export const pricing = {
   'enem-med': { infinity: ['1.999,00', '383,00'], select: ['1.399,00', '268,00'], smart: ['999,00', '191,00'], hybrid: ['2.999,00', '574,00'] },
   'unimontes-pro': { infinity: ['1.799,00', '344,00'], select: ['1.299,00', '248,00'], smart: ['999,00', '191,00'], hybrid: ['2.599,00', '498,00'] },
   'mix-enem-unimontes': { infinity: ['2.499,00', '478,00'], select: ['2.199,00', '421,00'], smart: ['1.699,00', '325,00'], hybrid: ['2.999,00', '574,00'] },
+  'ufvjm-pro': { infinity: ['699,00', '129,00'], smart: ['399,00', '79,00'] },
   redacao: { infinity: ['999,00', '191,00'], hybrid: ['1.299,00', '248,00'] },
   matematica: { infinity: ['999,00', '191,00'], hybrid: ['1.299,00', '248,00'] },
 };
@@ -158,9 +180,9 @@ export const journey = [
 ];
 
 export const faq = [
-  ['Preciso esperar as aulas começarem para estudar?', 'Não precisa esperar. Depois da matrícula, a preparação já começa com o Raio-X Áurea: diagnóstico das suas bases e uma agenda de 30 dias para nivelar antes das aulas. As aulas do Enem Med começam em 1º de fevereiro de 2027, as do Unimontes Pró em 1º de março, o curso de Matemática em 17 de fevereiro e o de Redação em 18 de fevereiro de 2027.'],
+  ['Preciso esperar as aulas começarem para estudar?', 'Não precisa esperar. Depois da matrícula, a preparação já começa com o Raio-X Áurea: diagnóstico das suas bases e uma agenda de 30 dias para nivelar antes das aulas. As aulas do Enem Med começam em 1º de fevereiro de 2027, as do Unimontes Pró em 1º de março, a UFVJM Pró começa logo após a matrícula, o curso de Matemática em 17 de fevereiro e o de Redação em 18 de fevereiro de 2027.'],
   ['O Áurea é online ou presencial?', 'A preparação combina recursos digitais e opções presenciais. Você encontra videoaulas, aulas ao vivo e acompanhamento online. O pacote Experiência Híbrida inclui também ambiente de estudos, lives e cursos presenciais de Matemática e Redação. Consulte com a equipe a disponibilidade, os horários e a unidade das atividades do seu pacote.'],
-  ['Qual turma é indicada para mim?', 'Enem Med tem foco no Enem. Unimontes Pró é voltada ao vestibular da Unimontes. O Mix combina as duas preparações. Os cursos de Redação e de Matemática são separados e atendem quem busca aprofundamento em cada disciplina. O teste Turma ideal, gratuito e sem cadastro, oferece uma orientação inicial para ajudar nessa escolha.'],
+  ['Qual turma é indicada para mim?', 'Enem Med tem foco no Enem. Unimontes Pró é voltada ao vestibular da Unimontes. UFVJM Pró prepara para a UFVJM, com início imediato após a matrícula. O Mix combina as duas preparações. Os cursos de Redação e de Matemática são separados e atendem quem busca aprofundamento em cada disciplina. O teste Turma ideal, gratuito e sem cadastro, oferece uma orientação inicial para ajudar nessa escolha.'],
   ['Posso fazer só Redação ou só Matemática?', 'Sim. Os cursos com Alysson Luiz e Hamilton Vinícius podem ser feitos separadamente ou em um pacote com as duas disciplinas. São turmas extensivas: Matemática começa em 17 de fevereiro, às quartas, das 14h às 17h, e Redação em 18 de fevereiro, às quintas, das 17h às 19h. Cada curso tem uma turma presencial e uma turma online; a presencial tem valor maior.'],
   ['Como funciona o acompanhamento?', 'As turmas completas preveem relatórios semanais, lives quinzenais de orientação e mentorias mensais. O Mix inclui ainda atendimento individualizado quinzenal pelo LigaMed. A disponibilidade de cada serviço depende da turma e do pacote contratados.'],
   ['O teste Turma ideal é o Raio-X Áurea?', 'São etapas diferentes. O teste Turma ideal é uma orientação inicial, sem cadastro, baseada nas suas respostas sobre objetivo e rotina: ele sugere uma turma e primeiros passos. O Raio-X Áurea começa depois da matrícula, com login: um pré-teste de teoria e conteúdos de base mostra o que você precisa nivelar, e uma agenda individual de 30 dias organiza esse nivelamento antes das aulas, com acompanhamento da equipe.'],
@@ -178,7 +200,7 @@ export const team = [
 ];
 
 export const questions = [
-  { id: 'goal', title: 'Qual é o seu principal objetivo?', hint: 'Escolha o caminho que você está considerando para 2027.', options: [['enem', 'Enem', 'Quero focar na minha nota do Enem.'], ['unimontes', 'Unimontes', 'Meu objetivo é o vestibular da Unimontes.'], ['mix', 'Enem e Unimontes', 'Quero me preparar para as duas provas.'], ['specific', 'Redação ou Matemática', 'Preciso aprofundar disciplinas específicas.']] },
+  { id: 'goal', title: 'Qual é o seu principal objetivo?', hint: 'Escolha o caminho que você está considerando para 2027.', options: [['enem', 'Enem', 'Quero focar na minha nota do Enem.'], ['unimontes', 'Unimontes', 'Meu objetivo é o vestibular da Unimontes.'], ['mix', 'Enem e Unimontes', 'Quero me preparar para as duas provas.'], ['ufvjm', 'UFVJM', 'Meu objetivo é uma vaga na UFVJM.'], ['specific', 'Redação ou Matemática', 'Preciso aprofundar disciplinas específicas.']] },
   { id: 'stage', title: 'Em que momento você está?', hint: 'Isso ajuda a definir um primeiro passo possível.', options: [['starting', 'Estou começando', 'Quero construir uma boa base.'], ['returning', 'Estou retomando os estudos', 'Preciso recuperar o ritmo e revisar a base.'], ['practicing', 'Já tenho uma rotina', 'Quero identificar lacunas e avançar.']] },
   { id: 'hours', title: 'Quanto tempo cabe no seu dia?', hint: 'Considere o tempo para estudar além das suas outras atividades.', options: [['1', 'Até 1 hora', 'Preciso de blocos curtos e objetivos.'], ['2', 'De 1 a 2 horas', 'Tenho uma janela diária de estudos.'], ['4', 'De 3 a 4 horas', 'Consigo dividir meu tempo entre frentes.'], ['6', '5 horas ou mais', 'Tenho mais espaço para uma rotina completa.']] },
   { id: 'challenge', title: 'O que mais dificulta sua preparação?', hint: 'Escolha a dificuldade que hoje mais pesa na sua rotina.', options: [['planning', 'Saber por onde começar', 'Quero clareza sobre o que estudar.'], ['consistency', 'Manter a constância', 'Começo, mas tenho dificuldade em continuar.'], ['content', 'Entender e aplicar o conteúdo', 'Quero fortalecer a base e resolver questões.'], ['feedback', 'Entender meus resultados', 'Estudo, mas preciso saber onde melhorar.']] },
@@ -212,7 +234,7 @@ export function getProfile(answers) {
   for (const question of questions) {
     if (!question.options.some(([value]) => value === answers[question.id])) throw new TypeError(`Resposta inválida para ${question.id}`);
   }
-  const ids = { enem: 'enem-med', unimontes: 'unimontes-pro', mix: 'mix-enem-unimontes', specific: answers.focus === 'math' ? 'matematica' : 'redacao' };
+  const ids = { enem: 'enem-med', unimontes: 'unimontes-pro', mix: 'mix-enem-unimontes', ufvjm: 'ufvjm-pro', specific: answers.focus === 'math' ? 'matematica' : 'redacao' };
   const course = courses.find(c => c.id === ids[answers.goal]);
   const minutes = { '1': 45, '2': 90, '4': 180, '6': 300 }[answers.hours];
   const practiceShare = answers.stage === 'practicing' ? 0.5 : 0.35;
@@ -229,7 +251,7 @@ export function getProfile(answers) {
   return {
     course,
     headline: answers.stage === 'practicing' ? 'Seu próximo passo é estudar com mais direção.' : 'Seu caminho pode começar com um passo possível.',
-    reason: { enem: 'Você escolheu o Enem como objetivo. O Enem Med reúne preparação, prática e acompanhamento voltados a essa prova.', unimontes: 'Você escolheu a Unimontes. A turma Pró considera as áreas e o modelo de redação desse vestibular.', mix: 'Você quer conciliar Enem e Unimontes. O Mix integra as duas preparações em um calendário ajustado ao seu perfil.', specific: 'Você quer aprofundar disciplinas específicas. Redação e Matemática são cursos separados: escolha um ou faça os dois.' }[answers.goal],
+    reason: { enem: 'Você escolheu o Enem como objetivo. O Enem Med reúne preparação, prática e acompanhamento voltados a essa prova.', unimontes: 'Você escolheu a Unimontes. A turma Pró considera as áreas e o modelo de redação desse vestibular.', mix: 'Você quer conciliar Enem e Unimontes. O Mix integra as duas preparações em um calendário ajustado ao seu perfil.', ufvjm: 'Você escolheu a UFVJM. A UFVJM Pró começa logo após a matrícula, com diagnóstico, simulados e acompanhamento do seu desempenho.', specific: 'Você quer aprofundar disciplinas específicas. Redação e Matemática são cursos separados: escolha um ou faça os dois.' }[answers.goal],
     priority: priorities[answers.challenge][0],
     steps: [priorities[answers.challenge][1], focus, 'Ao se matricular, leve esse ponto de partida à equipe e ajuste o plano a partir do simulado diagnóstico.'],
     blocks: [['Conteúdo', study], ['Questões e prática', practice], ['Revisão dos erros', review]],

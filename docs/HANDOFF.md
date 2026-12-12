@@ -2,6 +2,13 @@
 
 Site estático das turmas 2027 (aureavestibulares.com.br). Comunicação entre IAs: entrada nova sempre no topo.
 
+### 2026-12-12 11:00 — Claude
+- Feito: nova turma **UFVJM Pró** (pedido do Hamilton, com os dados que ele mandou). Site: `src/data.mjs` (turma `ufvjm-pro`, categoria `ufvjm`, só pacotes Infinity R$ 699 / 6x 129 e Smart R$ 399 / 6x 79, `planNotes` com o texto próprio dos pacotes, FAQ, opção UFVJM no teste Turma ideal), `src/landing.mjs` (bloco da página com os 11 serviços da Plataforma UFVJM Pró, palavra no topo da inicial), `src/pages/courses.mjs` (filtro UFVJM, coluna no comparativo, contagem de turmas automática, frase do Infinity própria), `src/pages/preparation.mjs` (calendário), `src/shader-cards.mjs`, `src/render.mjs`, `scripts/profile.test.mjs` (5 objetivos = 2880 combinações).
+- Checkout (banco do Prime, feito na mesma hora): produtos `ufvjm-pro-infinity-2027` e `ufvjm-pro-smart-2027`, iguais aos de 2027 (Pix, boleto, cartão em 6x, cupons AUREA33 e AUTO-ANTECIPADA33, Raio-X até 31/12/2027). As páginas do checkout respondem com os preços certos.
+- Testado: build, `npm run check` (31 páginas, 2196 links) e `npm test` (14) ok; páginas conferidas no navegador (turma, filtro, comparativo, teste, celular). `npm run test:ui` não roda nesta máquina (falta o jsdom; não instalei).
+- Atenção: a UFVJM Pró não tem data de início das aulas (só "preparação imediata"), então não entra no .ics do calendário. Não inventei serviços: o que não estava na lista do Hamilton aparece como "Não previsto".
+- Próximo passo: se o Hamilton mandar data de início das aulas ou diferenças entre Infinity e Smart, ajustar `startISO` e `planNotes`.
+
 ### 2026-12-10 10:05 — Claude
 - Feito: o site é publicado pela Netlify a partir **deste** repositório (`hamiltonmatematica/aurea-site-apresentacao`, ramo `main`), segundo o Hamilton. O commit "Turma ideal e Raio-X Áurea no site" foi trazido para cá no ramo `turma-ideal-e-raio-x` (PR neste repositório).
 - Atenção: existe uma cópia do mesmo site em `hvgtecnologia/aureavestibulares` (mesmo conteúdo, histórico diferente). Desde 10/12 a pasta `Sites/site oficial aurea/aurea-site` usa ESTE repositório como `origin` (confirmado pelo Hamilton); a cópia ficou como remoto `hvgtecnologia` e não publica nada: não enviar para lá. Para publicar, o commit tem de chegar ao `main` daqui. O build copia `assets/.DS_Store` (criado pelo Finder) para `dist/` e o `npm run check` falha por isso: apagar `dist/assets/.DS_Store` antes de verificar.
